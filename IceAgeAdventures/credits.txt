@@ -1,0 +1,687 @@
+Gameloft
+
+Executive Producers
+Julie Beaugrand
+Francois Gerner
+
+Gameloft Auckland
+
+Managing Director
+Patrick Wagner
+
+Technical Director
+Daniel Stephens
+
+Art Directors
+Jonathan Dower
+Christopher Gorham
+
+Design Director
+Greg Herboek
+
+Production Director
+Trevor Gamon
+
+Principal Producer -- Creation
+Gustav Seymore
+
+Principal Designer
+Fawzi Mesmar
+
+Principal Environment Artist
+Pat Dunal
+
+Principal 2D Artist
+Matt Gretton
+
+Principal Animator
+Jason Tassell
+
+Principal Character Artist
+Soo-Ling Lyle Tassell
+
+Producer
+Ellen Jurik
+
+Android/W8 Producer
+Marie-Laure Maurannes
+
+Lead Game Designer
+Jerome Kelsey
+
+Designer
+Cliff Kamarga
+
+Game Economy Designer
+Julien Le Cadre
+
+Writer
+Sam Gill
+
+Lead Programmers
+Didier Pujol
+Jared Watt
+Vaughan Sanders
+
+Programmers
+Evgeny Yashin
+Daniel Barry
+Asif Memon
+Vijay Thirukonda
+Praveen Babu J D
+Li Kokwah
+Bryce Booth
+Will Baker
+Roy Lye
+Andrew McArthur
+William McVicar
+Andrey Pavlov
+
+Lead Engine Programmer
+Ryan Anderson
+
+Engine Programmers
+Eugene Goh
+Valeriy Lashmanov
+Joshua Camille
+Liam De Koster-Kjaer
+Antonio Lattanzio
+Christophe Le Bouil
+Altair Martinez
+William McVicar
+
+Lead Online Programmer
+Jonathan Lawrence
+
+Online Programmers
+Michael Bell
+Rong Yang
+Frank Liu
+Thomas Gomes
+Vladimir Semenov
+
+Programming Special Thanks
+Aaron Stafford
+Nicholas Christian
+Sean Flannigan
+Didier Pujol
+Igor Krushch
+
+Lead Artists
+Steven Tramacchi
+
+Lead Technical Artist
+Caroline Jeffries
+
+Technical Artist
+Alexey Botkov
+
+Junior Technical Artist
+Daniel Hoogland
+
+Senior Environment Artist
+Garreth King
+
+Environment Artists
+Xiao Tian
+Anna Ewing
+Bikram Kshetrimayum
+Regan Music
+
+Lead Character Artists
+Xinbo Yang
+
+Character Artists
+Kazuko Nishitani
+Adi Potgieter
+Paul Andrews
+Andrew Westwood
+
+Animators
+Nick Smith
+Samuel Jenks
+Craig Eickhoff
+Mike Paech
+Katherine Naeher
+
+Concept Artist
+Sam Yang
+
+Lead UI Artist
+Gregor Czaykowski
+
+UI Artists
+Jano Vesina
+Haneen Fahmi
+
+Additional Art
+Dean Stolpman
+Kun Peng Wang
+Anton Tenitsky
+Tommy Zhou
+Karinga Wells
+Sean Gush
+
+Gameloft Auckland QA
+
+Quality Assurance Lead
+Nickolas Gardner
+
+Quality Assurance
+Fiona Barnes
+Sandeep Thumu
+Raziq Shaikh
+Keilan Irvine
+Carl Leducq
+Brandon Dawson
+Reef Bates
+Sandhiya Muthukrishnan
+Scott Emery
+
+Customer Experience Designer
+Oliver Dallas
+
+Business Performance Managers
+Joey Chen
+Vivien Oesterle
+
+Business Performance Director
+Cecile Hemery
+
+Data Scientist
+Deepak Garg
+
+Global Group Marketing Manager
+Natalia Cyluk
+
+Game Community Manager
+Laetitia Bricout
+
+Human Resources
+Cris Zamudio
+Anggia Bertantus
+Laureen Dory
+Luma Ramadam
+Mignonne Rodrigues
+Hannah Laird
+Jay Fasavalu
+
+IT Support
+Nick Duff
+Nick Claasen
+Joshua Thomas
+
+Localization/Tracking Analysts
+Phoebe Zhong
+Sandeep Reddy Thumu
+Cecile Daguin
+Raziq Shaikh
+
+Localization Manager
+Alexis Green-Painchaud
+
+Localization Coordinators
+Alicja Buffa
+Fred Leung
+Oskar Matzke
+Marianne Marcel
+
+Localization
+Owen Weiss
+Timothy LeClair
+Angela Roberts
+Jana van Geest
+Chelsey Lam
+
+Localization Bug Specialists
+Frederic Moreau
+Elisa Troccoli
+Eric Millette
+
+Audio Director
+Arnaud Galand
+
+Music
+Alexandre Jacob
+
+Sound Design
+Bart Klepka
+
+Additional Sound Design
+David Jalbert
+Scott Shaw
+
+Voice-Over Manager
+Jason Cushing
+
+Casting and Production
+SomaTone Interactive Inc.
+
+Voice-Over Producer
+Ben Brown
+
+Talent Coordinator
+Ben Brown
+
+Voice-Over Director
+Nick Thomas
+
+Voice Actor
+John Leguizamo (Sid)
+Denis Leary (Diego)
+Ray Romano (Manfred)
+
+Diamond White (Herd Kids)
+Tyler Merna (Herd Kids)
+Riley Stewart (Herd Kids)
+
+Cover Art Director
+Gael Leprevost
+
+Art Icon Producer
+Eva Prada
+
+Cover Artists
+David Laguens
+Eduardo Herrera
+
+World Audio Technical Manager
+Ulrich Frantz
+
+Lead Sound QA
+Gabriel Boivin-Simard
+
+Sound QA
+Veronique Tremblay
+Francois Suter
+Mathieu Cabot
+Laurence Berard-Mondou
+Sebastien Clermont
+Emma Brossard
+
+Gameloft Vietnam
+
+Studio Manager
+Eric Lux
+
+Lead Producer
+Arthur Michoux
+Sebastien Angulo
+
+Producer
+Christian Kündig
+Le Ngoc Hung
+
+Studio Lead Programmer
+Dinh Van Tien
+
+Lead Programmer
+Nguyen Huy Dung
+Tran Tuan Diep
+
+Programmers
+Nguyen Huu Bang
+Nguyen Thi Xuyen
+Giang Viet Hung
+Ngo Duc Hai
+Nguyen Hoai Nam
+Tran Viet Dung
+Dao Ba Duy
+Vu Van Tu
+Nguyen Khac Hung
+Nguyen Ba Dao
+To Van Trung
+
+Designer
+Nguyen Quoc  Hoan
+Nguyen Trung Hieu
+
+3D Artist
+Hoang Thi Lien
+
+QA Manager
+Nguyen Truong Dinh
+
+QA Project Manager
+Dang Quang Dung
+
+Quality Assurance Lead
+Thai Anh Tu
+
+QA Testers
+Nguyen Bao Khanh
+Pham Trung Hieu
+Nguyen Duc Lam
+Bui Dang Nguyen Khoi
+Vu Hong Hanh
+Tran Xuan Hai
+Le Truong Giang
+Nguyen Van Dai
+Tran Viet Duc
+Vu Quang Hung
+Ngo Dinh Quang
+
+Lead Sound QA
+Nguyen Thanh Dat
+
+Sound QA
+Nguyen Thi Chi
+Hoang Thi Thanh Nga
+Nguyen Xuan Quang
+Vu Manh Quan
+Nguyen Duy Duc
+Dao Huy Tien
+Nguyen Thu Hien
+
+PRODUCER
+Phan Hai Trieu
+
+LEAD PROGRAMMER
+Vo Van Khoa
+
+PROGRAMMER
+Truong Quoc Chien
+Nguyen Nhu Viet
+Le Nguyen Giap
+Dao Huu Long
+Bui Tran Hoat
+Pham Truong Tien Sy
+Tran Duy Khanh
+
+GRAPHIC DESIGNER
+Le Hung Ba
+Luong Thi Thuy Trang
+
+3D ARTIST
+Le Vo Dung
+Nguyen Kim Minh Dang
+
+QA STUDIO MANAGER
+Nguyen Le Minh Trieu
+
+QA PROJECT MANAGER
+Ta Phu Cuong
+
+QA LEAD
+Nguyen Tran Thuyen
+
+QA
+Pham Ngoc Khanh
+Le Hai Dang
+Tran Nhat Gia An
+Le Viet Khoi
+Tran Dinh Duong
+Thach Ngoc Thien
+Vu Xuan Anh
+Nguyen Minh Thanh
+Huynh Thi Truc Linh
+Tran Trong Ha Binh
+Ho Nguyen Hoang Lam
+
+LEAD SOUND QA
+Huynh Tuan Kiet
+
+SOUND QA
+Ta Tuan Anh
+Hoang Duong
+
+Gameloft Japan
+
+Studio Manager
+Camille Houssais
+
+Production Manager
+Thibault Beuve
+
+Producer
+Christophe Couderq
+
+Localization Lead
+Chihomi Sasaki
+
+Localization
+Keigo Yoshida
+Wakako Ito
+Serina Nishioka
+Kaori Imamura
+Miho Higuchi
+Keiko Nokubi
+
+QA Manager
+Akane Kirimoto
+
+Quality Assurance Leads
+Aya Sakaue
+Yusaku Minamisawa
+
+Quality Assurance
+Minami Uekusa
+Kazuyuki Tsuji
+Takaaki Suzuki
+Wataru Sato
+Yoko Miyashita
+Tan Tran Duy
+Anh Bui Phuc
+Chi Nguyen Tran Lan
+Hien Dinh Thi
+Chen Chen
+Tingting Liu
+
+Gameloft Cluj (Romania)
+
+World QA Manager
+Nicusor Cojocaru
+
+QA Managers
+Simion Dordea
+Nicolae Octavian Nicoara
+
+QA Senior Project Managers
+Daniel Oprean
+Claudiu Adrian Tecsa
+
+QA Project Manager
+Ruxandra Nicolescu
+
+Quality Assurance Leads
+Diana Laura Copindean
+Mihai Ninu
+Andrei Liviu Derevlean
+
+Quality Assurance Seniors
+Nicoleta Timis
+Aurelian Remus Ujica
+Alexandru Pavilcu
+Teodora Alexandra Nicoara
+Sergiu Adrian Marginean
+Adrian Pop
+
+Quality Assurance
+Alexandru Bogdan Rosu
+Alexandru Cristian Timoce
+Alpar Laszlo Kovacs
+Amalia Cosmina Borbely
+Gabriel Hajdu
+Horatiu Claudiu Gorgan
+Ildiko Etelka Kerekes
+Ionut Rob
+Ionut Vlad Popa
+Mihai Szekeres
+Mihai Tiberiu Ionce
+Radu Tirnovan
+Sergiu Adrian Marginean
+Virginia Anca Oprean
+Norbert Zsolt Balazs
+
+QA Project Managers
+Claudiu Adrian Tecsa
+Adrian Liviu Cristian
+
+Quality Assurance Leads
+Mihai Florin Mesesan
+Catana Catalin
+Hunor Aron Hosszu
+
+Quality Assurance Seniors
+Sergiu Dan Radu
+Vlad Marchis
+Sorin Mitrache
+Laszlo Kiss
+Adela Camelia Moldovan
+Adrian Cosmin Lazar
+Timis Alexandru Mihai
+
+Quality Assurance
+Ovidiu Valentin Cuesdeanu
+George Galan
+Maria Patarniche
+Cristina Maria Lazaroae
+Mircea Adrian Panfil
+Beatrix Yvett Bako
+Rares Mihai Avram
+Pop Adrian
+Alexandra Cioba
+Oana Valentina Ludusan
+Mircea Dan Oltean
+Alexandru Baican
+Bogdan Fat Alexandru
+Boros Ciprian Ionut
+Catarig Maria Sorina
+Chis Vasile
+Ciprian Vlad Tarnavean
+Cristian Dan Baica
+Ionut Daniel Boha
+Levente Sacal
+Macovei Doru Alexandru
+Maier Georgiana Roxana
+Rebrisorean Vasile Nicolae
+Sabina Sveica
+Silviu Marian Curuciuc
+Somesan Pavel Flaviu
+Teofil Pasca
+
+QA Project Manager
+Alexandru Moldovan
+
+Quality Assurance Seniors
+Toth Denis Adrian
+Uifalean Gabriel
+
+Quality Assurance
+Andreca Calin Vasile
+Astilean Andrei Florin
+Barabasy Ervin
+Candrea Bozga Laurentiu
+Chis Bogdan
+Furdui George Paul
+Ginfalean Razvan
+Kerekes Ildiko Etelka
+Lupu Sebastian Mircea
+Marcian David Vlad
+Munteanu Marius Dan
+Paun Oana
+Platon Dragos
+Sabo Sebastian
+Severin Adrian Nicolae
+Tobias Bulcsu Zsolt
+
+Gameloft Korea
+
+Studio Manager
+Taeil Kim
+
+Producer
+Kihoon Kim
+
+QA Manager
+Seongjoon Lee
+
+Localization Lead
+Semin Jeon
+
+Localization
+Yuna Park
+Cheolbeom Jeon
+Jiyoon Lee
+
+QA Leads
+Hyesung Ryu
+Moran Jung
+
+QA Testers
+Minji Kim
+Jinwoo Lee
+Hyunjin Lee
+Minsuk Kim
+Yukyoung Kim
+Minji Choi
+Youngjoo Lee
+
+World Art Team (Barcelona)
+Gwenael Heliou
+Juri Pratesi
+
+Gameloft Sofia (Bulgaria)
+
+QA Manager
+Martin Tsenov
+
+QA Project Managers
+Gergana Pachalieva
+Mihai Chitanu
+
+Quality Assurance Leads
+Anton Spirin
+Ivan Marinov
+Tsvetelina Yurukova
+Martin "Trixter" Mitrev
+
+Quality Assurance Seniors
+Hristina Nikolova
+Ivan Peternac
+Plamena Ilieva
+Nikolay Yotkov Yotov
+Viktor Stankov
+
+Quality Assurance
+Aleksandar Tsankov
+Angel Iliev
+Bogomil Kachamachkov
+Boyan Kirov
+Damyan Penchev
+Dimitar Dimitrov
+Galin Iliev
+Georgi Lumbev
+Georgi Dimitrov
+Ivan Mihaylov
+Ivan Voulpe
+Kaloyan Zlatanov
+Kiril Lambrev
+Konstantin Maleev
+Konstantin Tyankov
+Martin Nikolov
+Martin Tsakov
+Milan Kirilov
+Miroslav Gruev
+Miryana Nyagolova
+Nikolay Lichev
+Nikolay Yotov
+Nguyen Ngan
+Plamen Daskalov
+Shteliyan Shiderov
+Stanislav Slavov
+Stoyan Yonchovski
+Teodor Aleksiev
+Ventsi Petrov
+Veselin Stamenov
+
+Gameloft Cluj QA Tracking
+
+Business Intelligence QA Leads
+Antonio Norbert Szlobodnic
+Emanuela Lavinia Sandu
+Florin Calin Badescu
+Alexandru "Cradle" Dongo
+Andrei Ionut Terec
+Kinga Eva Pop
+Mihai Smeu-Mare

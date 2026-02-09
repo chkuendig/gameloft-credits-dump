@@ -1,0 +1,360 @@
+============================================================
+SHARK DASH - CREDITS (Hanoi Studio)
+============================================================
+    © 2014 GAMELOFT
+ INFO: www.gameloft.com
+
+Original Concept
+    Stanislas Dewavrin
+
+Executive Producers
+    Arnaud Bonnard
+    Charles-Antoine Gabrielli
+
+Producer and Game Designer
+    Roc Alabern
+
+Lead Programmer
+    Fabio Figueiredo
+
+Programming
+    Fabio Figueiredo
+    Jordi Granados
+
+Graphic Artists
+    Paco Martinez
+    Francisco Viloria
+
+Studio Lead Graphic Artist
+    Toni Yeste
+
+Level Design
+    Roc Alabern
+    Nicolas Martin
+
+Additional Programming
+    Krzysztof Kajdasz
+    Pin-Sho Feng
+    Mihai Sebea
+    Inhar Molinero
+    Adrian Demetrescu
+    Dietmar Suoch
+
+2D Illustrations
+    Simon Loche
+
+2D Art Director
+    Toni Rodriguez
+
+Studio Creative Director
+    Diego Barragan
+
+Studio Technical Director
+    Catalin Vasile
+
+Studio Lead Online Programmer
+    Albert Puertolas
+
+UI Art Director
+    Juri Pratesi
+
+UI Artist
+    Paco Martinez
+    Jimmy Lorente
+
+Studio Manager
+    Alexandru Adam
+
+Audio Director
+    Arnaud Galand
+
+Music
+    Vincent Labelle
+    Alexandre Jacob
+
+Sound Design
+    David Jalbert
+
+Assistant Producer
+    Gladys Deussner
+
+Hanoi Studio
+
+Executive Producer
+    Damien Blondel
+
+Studio Manager
+    Eric Lux
+
+Lead Producer
+    Arthur Michoux
+
+Producer
+    Christian Kuendig
+
+Lead Programmer
+    Nguyen Huy Dung
+    Dinh Van Tien
+
+Programming
+    Tran Tuan Diep
+    Hoang Tuan Minh
+    Nguyen Duc Manh
+    Ta Anh Tu
+    Nguyen Huu Bang
+
+Lead Graphic Artist
+    Sulcz Attila
+
+Graphic Artists
+    Pham Ngoc Son
+
+Game Designers
+    Nguyen Huu Long
+    Cu Hong Giang
+
+World iOS QA Managers
+    Nicusor Cojocaru
+
+QA Manager iOS Creations
+    Marius Valentin Voicu
+
+Quality Assurance Manager
+    Viorel Vilcu
+
+QA Project Manager
+    Ionut Pompei Hudrea
+
+QA Leads
+    Vlad Vascencu
+    Karoly-Edward Racz
+    Florin Ionut Perte
+    Claudiu Valentin Paraschiv
+    Ion Paul Curalariu
+    Mihai Banica
+
+QA Testers
+    Catalin Marius Oprescu
+    Cristina Daniela Dumitrascu
+    Cristian Munteanu
+    Stefan Bairac
+    Andreea Petrovici
+    Catalin Alexandru
+    Virgil Petrea
+    Cristina Albinet
+    Bogdan Stefan Rizescu
+    Andrei Lucian Vaduva
+    Bogdan Gabriel Damian
+    Cristian Razvan Bogdanescu
+    Teodor Hoza
+    Danut Mihai Ilie
+    George Emanuel Mironescu
+    Filip Gabriel Panaite
+    Eduard Cristian Radu
+    Ionut Mihai Gurau
+    Tiberiu Gabriel Marinescu
+    Liviu Ailutoae
+    Corina Lucia Anton
+    Vladimir George Panoiu
+    Bogdan Alexandru Oprea
+    George Eduard Popescu
+    George Alexandru Danilescu
+    Alexandru Daniel Adochitei
+    Daniel Florin Popescu
+    Alexandra Mare
+    Alexandra Sandu
+    Horatiu Marius Rus
+    Voicu Simon
+    Bogdan Marian Pop
+    Edmond Alexandru Sabou
+    Mihai Boca
+    Erling Doru Stan
+    Florin Adrian Danciu
+    Haralambie Lungu
+    Bogdan Butucescu
+    Tudor Bogdan
+    Vinicius Bogdan Pop
+    Marin Marginean
+    Serban Comanescu
+    Andrei Gal
+    Radu Ovidiu Vancea
+    Adrian Ilie
+    Adrian Marian Despa
+    Alexandra Petra Dumitrescu
+    Alexandru Cristian Chircu
+    Alexandru Popescu
+    Alexandru Valentin Stanciu
+    Alexandru Nezvinschi
+    Alin Gabriel Stoenoaia
+    Ana Maria Mititelu
+    Andreea Dragoman
+    Andreea Manuela Vatamanu
+    Andrei Diu
+    Andrei Boiangiu
+    Andra Ioana Bardasuc
+    Andrei Calin Dumitrescu
+    Andrei Mihai Ionescu
+    Andrei Moroseanu
+    Claudia Valentina Tase
+    Corneliu Buduianu
+    Cosmin Constantin Sianu
+    Costin Rosu
+    Cristina Stefania Herta
+    Cristian Alexandru Tone
+    Cristian Andreita
+    Dorin Cristian Girbea
+    Elena Barath Volf
+    Eugen Teodor Sfirlos
+    Flavian Miu
+    Florin Dunuta
+    Florian Daniel Popescu
+    Gabriel Chivu
+    George Constantin Tureac
+    Horia Teodor
+    Ionut Vlad Gavrilescu
+    Ioan Lucian Florea
+    Ioana Otilia Moraru
+    Iulian Badoi
+    Laurentiu Boeriu
+    Marcus Petronius Enache
+    Mihai Victor Nicolae Preda
+    Marius Cristian Dima
+    Marius Nedelescu
+    Marius Pahontu
+    Marius Nicolae Rosu
+    Mihai Dumitru
+    Mircea Stan
+    Octavian Botel
+    Oriana Elisabeta Pavaloaia
+    Ovidiu Florian Barceanu
+    Ovidiu Firac
+    Paul Alexandru Vasilache
+    Radu Stefan Nita
+    Radu Emanoil Pavel
+    Razvan Alexandru Giurgiu
+    Sergiu Bogdan Mohaci
+    Silviu Vasile Smeria
+    Silviu Denu
+    Stefan Alexandru Pacoste
+    Stefan Emanuel Predoiu
+    Tudor Robert Coller
+    Valentin Petrache
+    Valeriu Ionut Manta
+    Vlad Cristian Sfera
+
+Audio QA Manager
+    Ulrich Frantz
+
+Audio QA
+    Gabriel Boivin-Simard
+    Gaetan Tremblay
+    Sebastien Menard
+    Veronique Tremblay
+    Geoffrey Buchanan
+    Tran An Phu
+    Nguyen Thanh Hung
+
+QA Tracking Team
+
+Business Intelligence QA Manager
+    Victor Catalin Raicu
+
+Business Intelligence QA Studio Leads
+    Gabriela Sorina Sandu
+    Stefan Nicolae Vinasi
+
+Business Intelligence QA Leads
+    Cristian Gheorghe Tocila
+    Emanuela Lavinia Sandu
+    Kinga Eva Pop
+
+Business Intelligence QA Senior Testers
+    Loredana Maria Iuhas
+    Marius Florin Vecian
+    Cristian Florin Petrea
+    Bralostiteanu Sorin
+
+Business Intelligence QA Testers
+    Dragos Nicolae Armeanu
+    Kertesz Lorand
+    Rosu Bogdan Daniel
+
+Korea Team
+
+Project Manager
+    Kihoon Kim
+    Taeil Kim
+    Seongjoon Lee
+
+Localization Lead
+    Semin Jeon
+
+Localization
+    Yuna Park
+    Cheolbeom Jeon
+    Jiyoon Lee
+
+QA Lead
+    Hyesung Ryu
+    Seongryol Jin
+
+QA Testers
+    Hyomi Kim
+    Jaekeun Shin
+    In-gyu Song
+    Minji Kim
+    Moran Jung
+    Jungeun Kim
+    Taehyun Park
+    Youngjoo Lee
+    Jinwoo Lee
+    Sujeong Kim
+
+Production Research Manager
+    Amos Berger
+
+Senior Production Research Analyst
+    Elizabeth Cronin
+
+World Playtest Manager
+    Nahuel González
+
+Playtest Lead
+    Alexis Damián Vicens
+
+Game Expert
+    Luciano Lombardi
+
+Playtesters
+    Francisco Andrada
+    Leonardo Rodas
+    Alejandro Popovsky
+
+Game Economy Design Expert
+    Diego Barragan
+
+Game Economy Design Worldwide Coordinator
+    Alexandre Buyck
+
+Localization Manager
+    Alexis Green-Painchaud
+
+Localization Coordinators
+    Alicja Buffa
+    Fred Leung
+    Oskar Matzke
+
+Localization
+    Owen Weiss
+    Timothy LeClair
+    Matthew Aulis
+    Angela Roberts
+    Jana van Geest
+
+Physics Engine
+    Box2D
+    This product includes software developed by the OpenSSL Project for use in the OpenSSL Toolkit (http://www.openssl.org/).
+    ’Happy Sans’ font ©2009. Under license and created by Essqué Productions. www.essque-productions.com
+    ’Alba’ font © 2004-2014 Font Bros, a Minnesota Corporation. All Rights Reserved
+
+============================================================

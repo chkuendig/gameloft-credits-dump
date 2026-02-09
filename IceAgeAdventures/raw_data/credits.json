@@ -1,0 +1,1230 @@
+{
+  "credits": [
+    {
+      "title": "STR_TITLE"
+    },
+    {
+      "title": "STR_INFO"
+    },
+    {
+      "title": "STR_CREDITS"
+    },
+    {
+      "title": "STR_FOX"
+    },
+    {
+      "title": "STR_EXECUTIVE_PRODUCER",
+      "names": [
+        "STR_EXECUTIVE_PRODUCER_NAME1",
+        "STR_EXECUTIVE_PRODUCER_NAME2"
+      ]
+    },
+    {
+      "title": "STR_AUCKLAND_STUDIO"
+    },
+    {
+      "title": "STR_STUDIO_MANAGER",
+      "names": [
+        "STR_STUDIO_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_TECHNICAL_DIRECTOR",
+      "names": [
+        "STR_TECHNICAL_DIRECTOR_NAME"
+      ]
+    },
+    {
+      "title": "STR_ART_DIRECTOR",
+      "names": [
+        "STR_ART_DIRECTOR_NAME1",
+        "STR_ART_DIRECTOR_NAME2"
+      ]
+    },
+    {
+      "title": "STR_DESIGN_DIRECTOR",
+      "names": [
+        "STR_DESIGN_DIRECTOR_NAME"
+      ]
+    },
+    {
+      "title": "STR_PRODUCTION_DIRECTOR",
+      "names": [
+        "STR_PRODUCTION_DIRECTOR_NAME"
+      ]
+    },
+    {
+      "title": "STR_PRINCIPAL_PRODUCER",
+      "names": [
+        "STR_PRINCIPAL_PRODUCER_NAME"
+      ]
+    },
+    {
+      "title": "STR_PRINCIPAL_PRODUCER_PHASE_2",
+      "names": [
+        "STR_PRINCIPAL_PRODUCER_PHASE_2_NAME1"
+      ]
+    },
+    {
+      "title": "STR_PRINCIPAL_DESIGNER",
+      "names": [
+        "STR_PRINCIPAL_DESIGNER_NAME1"
+      ]
+    },
+    {
+      "title": "STR_PRINCIPAL_ENVIRONMENT_ARTIST",
+      "names": [
+        "STR_PRINCIPAL_ENVIRONMENT_ARTIST_NAME1"
+      ]
+    },
+    {
+      "title": "STR_2D_PRINCIPAL_ARTIST",
+      "names": [
+        "STR_2D_PRINCIPAL_ARTIST_NAME1"
+      ]
+    },
+    {
+      "title": "STR_PRINCIPAL_ANIMATOR",
+      "names": [
+        "STR_PRINCIPAL_ANIMATOR_NAME1"
+      ]
+    },
+    {
+      "title": "STR_PRINCIPAL_CHARACTER_ARTIST",
+      "names": [
+        "STR_PRINCIPAL_CHARACTER_ARTIST_NAME1"
+      ]
+    },
+    {
+      "title": "STR_PRODUCER",
+      "names": [
+        "STR_PRODUCER_NAME1"
+      ]
+    },
+    {
+      "title": "STR_ANDROID_PRODUCER",
+      "names": [
+        "STR_ANDROID_PRODUCER_NAME1"
+      ]
+    },
+    {
+      "title": "STR_SENIOR_DESIGNER",
+      "names": [
+        "STR_SENIOR_DESIGNER_NAME"
+      ]
+    },
+    {
+      "title": "STR_DESIGNER",
+      "names": [
+        "STR_DESIGNER_NAME"
+      ]
+    },
+    {
+      "title": "STR_GED",
+      "names": [
+        "STR_GED_NAME1"
+      ]
+    },
+    {
+      "title": "STR_WRITER",
+      "names": [
+        "STR_WRITER_NAME"
+      ]
+    },
+    {
+      "title": "STR_LEAD_PROGRAMMER",
+      "names": [
+        "STR_LEAD_PROGRAMMER_NAME_01",
+        "STR_LEAD_PROGRAMMER_NAME_02",
+        "STR_LEAD_PROGRAMMER_NAME_03"
+      ]
+    },
+    {
+      "title": "STR_PROGRAMMERS",
+      "names": [
+        "STR_PROGRAMMERS_NAME2",
+        "STR_PROGRAMMERS_NAME1",
+        "STR_PROGRAMMERS_NAME3",
+        "STR_PROGRAMMERS_NAME4",
+        "STR_PROGRAMMERS_NAME5",
+        "STR_PROGRAMMERS_NAME6",
+        "STR_PROGRAMMERS_NAME7",
+        "STR_PROGRAMMERS_NAME8",
+        "STR_PROGRAMMERS_NAME9",
+        "STR_PROGRAMMERS_NAME10",
+        "STR_PROGRAMMERS_NAME11",
+        "STR_PROGRAMMERS_NAME12"
+      ]
+    },
+    {
+      "title": "STR_LEAD_ENGINE_PROGRAMMER",
+      "names": [
+        "STR_LEAD_ENGINE_PROGRAMMER_NAME"
+      ]
+    },
+    {
+      "title": "STR_ENGINE_PROGRAMMERS",
+      "names": [
+        "STR_ENGINE_PROGRAMMERS_NAME1",
+        "STR_ENGINE_PROGRAMMERS_NAME2",
+        "STR_ENGINE_PROGRAMMERS_NAME3",
+        "STR_ENGINE_PROGRAMMERS_NAME4",
+        "STR_ENGINE_PROGRAMMERS_NAME5",
+        "STR_ENGINE_PROGRAMMERS_NAME6",
+        "STR_ENGINE_PROGRAMMERS_NAME7",
+        "STR_ENGINE_PROGRAMMERS_NAME8"
+      ]
+    },
+    {
+      "title": "STR_ONLINE_INTERLOCUTOR",
+      "names": [
+        "STR_ONLINE_INTERLOCUTOR_NAME"
+      ]
+    },
+    {
+      "title": "STR_ONLINE_PROGRAMMERS",
+      "names": [
+        "STR_ONLINE_PROGRAMMERS_NAME1",
+        "STR_ONLINE_PROGRAMMERS_NAME2",
+        "STR_ONLINE_PROGRAMMERS_NAME3",
+        "STR_ONLINE_PROGRAMMERS_NAME4",
+        "STR_ONLINE_PROGRAMMERS_NAME5"
+      ]
+    },
+    {
+      "title": "STR_PROGRAMMING_SPECIAL_THANKS",
+      "names": [
+        "STR_PROGRAMMING_SPECIAL_THANKS_NAME1",
+        "STR_PROGRAMMING_SPECIAL_THANKS_NAME2",
+        "STR_PROGRAMMING_SPECIAL_THANKS_NAME3",
+        "STR_PROGRAMMING_SPECIAL_THANKS_NAME4",
+        "STR_PROGRAMMING_SPECIAL_THANKS_NAME5"
+      ]
+    },
+    {
+      "title": "STR_LEAD_ARTIST",
+      "names": [
+        "STR_LEAD_ARTIST_NAME1"
+      ]
+    },
+    {
+      "title": "STR_LEAD_TECHNICAL_ARTIST",
+      "names": [
+        "STR_LEAD_TECHNICAL_ARTIST_NAME"
+      ]
+    },
+    {
+      "title": "STR_TECHNICAL_ARTIST",
+      "names": [
+        "STR_TECHNICAL_ARTIST_NAME"
+      ]
+    },
+    {
+      "title": "STR_JUNIOR_TECHNICAL_ARTIST",
+      "names": [
+        "STR_JUNIOR_TECHNICAL_ARTIST_NAME"
+      ]
+    },
+    {
+      "title": "STR_SENIOR_ENVIRONMENT_ARTIST",
+      "names": [
+        "STR_SENIOR_ENVIRONMENT_ARTIST_NAME"
+      ]
+    },
+    {
+      "title": "STR_ENVIRONMENT_ARTIST",
+      "names": [
+        "STR_ENVIRONMENT_ARTIST_NAME1",
+        "STR_ENVIRONMENT_ARTIST_NAME2",
+        "STR_ENVIRONMENT_ARTIST_NAME3",
+        "STR_ENVIRONMENT_ARTIST_NAME4"
+      ]
+    },
+    {
+      "title": "STR_LEAD_CHARACTER_ARTIST",
+      "names": [
+        "STR_LEAD_CHARACTER_ARTIST_NAME1"
+      ]
+    },
+    {
+      "title": "STR_CHARACTER_ARTISTS",
+      "names": [
+        "STR_CHARACTER_ARTIST_NAME1",
+        "STR_CHARACTER_ARTIST_NAME2",
+        "STR_CHARACTER_ARTIST_NAME3",
+        "STR_CHARACTER_ARTIST_NAME4"
+      ]
+    },
+    {
+      "title": "STR_ANIMATORS",
+      "names": [
+        "STR_ANIMATORS_NAME1",
+        "STR_ANIMATORS_NAME2",
+        "STR_ANIMATORS_NAME3",
+        "STR_ANIMATORS_NAME4",
+        "STR_ANIMATORS_NAME5"
+      ]
+    },
+    {
+      "title": "STR_CONCEPT_ARTIST",
+      "names": [
+        "STR_CONCEPT_ARTIST_NAME"
+      ]
+    },
+    {
+      "title": "STR_LEAD_UI_ARTIST",
+      "names": [
+        "STR_LEAD_UI_ARTIST_NAME"
+      ]
+    },
+    {
+      "title": "STR_UI_ARTISTS",
+      "names": [
+        "STR_UI_ARTIST_NAME1",
+        "STR_UI_ARTIST_NAME2"
+      ]
+    },
+    {
+      "title": "STR_ ADDITIONAL_ART",
+      "names": [
+        "STR_ ADDITIONAL_ART_NAME1",
+        "STR_ ADDITIONAL_ART_NAME2",
+        "STR_ ADDITIONAL_ART_NAME3",
+        "STR_ ADDITIONAL_ART_NAME4",
+        "STR_ ADDITIONAL_ART_NAME5",
+        "STR_ ADDITIONAL_ART_NAME6"
+      ]
+    },
+    {
+      "title": "STR_LOCAL_QA"
+    },
+    {
+      "title": "STR_LEAD_LOCAL_QA",
+      "names": [
+        "STR_LEAD_LOCAL_QA_NAME"
+      ]
+    },
+    {
+      "title": "STR_LOCAL_QA_TESTERS",
+      "names": [
+        "STR_LOCAL_QA_TESTERS_NAME1",
+        "STR_LOCAL_QA_TESTERS_NAME2",
+        "STR_LOCAL_QA_TESTERS_NAME3",
+        "STR_LOCAL_QA_TESTERS_NAME4",
+        "STR_LOCAL_QA_TESTERS_NAME5",
+        "STR_LOCAL_QA_TESTERS_NAME6",
+        "STR_LOCAL_QA_TESTERS_NAME7",
+        "STR_LOCAL_QA_TESTERS_NAME8",
+        "STR_LOCAL_QA_TESTERS_NAME9"
+      ]
+    },
+    {
+      "title": "STR_WORLD_GED_MANAGER",
+      "names": [
+        "STR_WORLD_GED_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_WORLD_GED_COORDINATOR",
+      "names": [
+        "STR_WORLD_GED_COORDINATOR_NAME"
+      ]
+    },
+    {
+      "title": "STR_CUSTOMER_XP_DESIGNER_LEAD",
+      "names": [
+        "STR_CUSTOMER_XP_DESIGNER_LEAD_NAME"
+      ]
+    },
+    {
+      "title": "STR_CUSTOMER_XP_DESIGNER",
+      "names": [
+        "STR_CUSTOMER_XP_DESIGNER_NAME"
+      ]
+    },
+    {
+      "title": "STR_BUSINESS_PERFORMANCE_MANAGERS",
+      "names": [
+        "STR_BUSINESS_PERFORMANCE_MANAGERS_NAME1",
+        "STR_BUSINESS_PERFORMANCE_MANAGERS_NAME2"
+      ]
+    },
+    {
+      "title": "STR_BUSINESS_PERFORMANCE_DIRECTOR",
+      "names": [
+        "STR_BUSINESS_PERFORMANCE_DIRECTOR_NAME1"
+      ]
+    },
+    {
+      "title": "STR_DATA_SCIENTIST",
+      "names": [
+        "STR_DATA_SCIENTIST_NAME"
+      ]
+    },
+    {
+      "title": "STR_GLOBAL_GROUP_MKT_MANAGER",
+      "names": [
+        "STR_GLOBAL_GROUP_MKT_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_GLOBAL_PRODUCT_MKT_MANAGER",
+      "names": [
+        "STR_GLOBAL_PRODUCT_MKT_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_COMMUNITY_MANAGER",
+      "names": [
+        "STR_COMMUNITY_MANAGER_NAME1"
+      ]
+    },
+    {
+      "title": "STR_HUMAN_RESOURCES",
+      "names": [
+        "STR_HUMAN_RESOURCES_NAME1",
+        "STR_HUMAN_RESOURCES_NAME2",
+        "STR_HUMAN_RESOURCES_NAME3",
+        "STR_HUMAN_RESOURCES_NAME4",
+        "STR_HUMAN_RESOURCES_NAME5",
+        "STR_HUMAN_RESOURCES_NAME6",
+        "STR_HUMAN_RESOURCES_NAME7"
+      ]
+    },
+    {
+      "title": "STR_IT_SUPPORT",
+      "names": [
+        "STR_IT_SUPPORT_NAME1",
+        "STR_IT_SUPPORT_NAME2",
+        "STR_IT_SUPPORT_NAME3"
+      ]
+    },
+    {
+      "title": "STR_LOC_TRACK_ANALYSTS",
+      "names": [
+        "STR_LOC_TRACK_ANALYSTS_NAME1",
+        "STR_LOC_TRACK_ANALYSTS_NAME2",
+        "STR_LOC_TRACK_ANALYSTS_NAME3",
+        "STR_LOC_TRACK_ANALYSTS_NAME4"
+      ]
+    },
+    {
+      "title": "STR_LOC_MANAGER",
+      "names": [
+        "STR_LOC_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_LOC_COORDINATORS",
+      "names": [
+        "STR_LOC_COORDINATORS_NAME1",
+        "STR_LOC_COORDINATORS_NAME2",
+        "STR_LOC_COORDINATORS_NAME3",
+        "STR_LOC_COORDINATORS_NAME4"
+      ]
+    },
+    {
+      "title": "STR_LOCALIZATION",
+      "names": [
+        "STR_LOCALIZATION_NAME1",
+        "STR_LOCALIZATION_NAME2",
+        "STR_LOCALIZATION_NAME3",
+        "STR_LOCALIZATION_NAME4",
+        "STR_LOCALIZATION_NAME5"
+      ]
+    },
+    {
+      "title": "STR_LOC_BUG_SPECIALISTS",
+      "names": [
+        "STR_LOC_BUG_SPECIALISTS_NAME1",
+        "STR_LOC_BUG_SPECIALISTS_NAME2",
+        "STR_LOC_BUG_SPECIALISTS_NAME3"
+      ]
+    },
+    {
+      "title": "STR_AUDIO_DIRECTOR",
+      "names": [
+        "STR_AUDIO_DIRECTOR_NAME"
+      ]
+    },
+    {
+      "title": "STR_MUSIC",
+      "names": [
+        "STR_MUSIC_NAME"
+      ]
+    },
+    {
+      "title": "STR_SOUND_DESIGN",
+      "names": [
+        "STR_SOUND_DESIGN_NAME"
+      ]
+    },
+    {
+      "title": "STR_ADDITIONAL_SOUND_DESIGN",
+      "names": [
+        "STR_ADDITIONAL_SOUND_DESIGN_NAME1",
+        "STR_ADDITIONAL_SOUND_DESIGN_NAME2"
+      ]
+    },
+    {
+      "title": "STR_VO_MANAGER",
+      "names": [
+        "STR_VO_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_VOICE_PRODUCTIOIN",
+      "names": [
+        "STR_VOICE_PRODUCTIOIN_NAME"
+      ]
+    },
+    {
+      "title": "STR_VOICE_PRODUCER",
+      "names": [
+        "STR_VOICE_PRODUCER_NAME1"
+      ]
+    },
+    {
+      "title": "STR_TALENT_COORDINATOR",
+      "names": [
+        "STR_TALENT_COORDINATOR_NAME1"
+      ]
+    },
+    {
+      "title": "STR_VO_DIRECTOR",
+      "names": [
+        "STR_VO_DIRECTOR_NAME1"
+      ]
+    },
+    {
+      "title": "STR_VO_ACTORS",
+      "names": [
+        "STR_VO_ACTORS_NAME1",
+        "STR_VO_ACTORS_NAME2",
+        "STR_VO_ACTORS_NAME3"
+      ]
+    },
+    {
+      "title": "STR_VO_HERD_KIDS",
+      "names": [
+        "STR_VO_HERD_KIDS_NAME1",
+        "STR_VO_HERD_KIDS_NAME2",
+        "STR_VO_HERD_KIDS_NAME3"
+      ]
+    },
+    {
+      "title": "STR_COVER_ART_DIRECTOR",
+      "names": [
+        "STR_COVER_ART_DIRECTOR_NAME_01"
+      ]
+    },
+    {
+      "title": "STR_COVER_ART_PRODUCER",
+      "names": [
+        "STR_COVER_ART_PRODUCER_NAME_01"
+      ]
+    },
+    {
+      "title": "STR_COVER_ARTIST",
+      "names": [
+        "STR_COVER_ARTIST_NAME_01",
+        "STR_COVER_ARTIST_NAME_02"
+      ]
+    },
+    {
+      "title": "STR_WORLD_AUDIO_TECH_MANAGER",
+      "names": [
+        "STR_WORLD_AUDIO_TECH_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_LEAD_SOUND_QA",
+      "names": [
+        "STR_LEAD_SOUND_QA_NAME"
+      ]
+    },
+    {
+      "title": "STR_SOUND_QA",
+      "names": [
+        "STR_SOUND_QA_NAME1",
+        "STR_SOUND_QA_NAME2",
+        "STR_SOUND_QA_NAME3",
+        "STR_SOUND_QA_NAME4",
+        "STR_SOUND_QA_NAME5",
+        "STR_SOUND_QA_NAME6"
+      ]
+    },
+    {
+      "title": "STR_SAI_STUDIO"
+    },
+    {
+      "title": "STR_HAN_STUDIO"
+    },
+    {
+      "title": "STR_HAN_STUDIO_MANAGER",
+      "names": [
+        "STR_HAN_STUDIO_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_HAN_LEAD_PRODUCER",
+      "names": [
+        "STR_HAN_LEAD_PRODUCER_NAME",
+        "STR_HAN_LEAD_PRODUCER_NAME1"
+      ]
+    },
+    {
+      "title": "STR_HAN_PRODUCER",
+      "names": [
+        "STR_HAN_PRODUCER_NAME1",
+        "STR_HAN_PRODUCER_NAME2"
+      ]
+    },
+    {
+      "title": "STR_HAN_ANDROID_LEAD",
+      "names": [
+        "STR_HAN_ANDROID_LEAD_NAME"
+      ]
+    },
+    {
+      "title": "STR_HAN_LEAD_PROGRAMMER",
+      "names": [
+        "STR_HAN_LEAD_PROGRAMMER_NAME1",
+        "STR_HAN_LEAD_PROGRAMMER_NAME2"
+      ]
+    },
+    {
+      "title": "STR_HAN_DEV",
+      "names": [
+        "STR_HAN_DEV_NAME1",
+        "STR_HAN_DEV_NAME2",
+        "STR_HAN_DEV_NAME3",
+        "STR_HAN_DEV_NAME4",
+        "STR_HAN_DEV_NAME5",
+        "STR_HAN_DEV_NAME6",
+        "STR_HAN_DEV_NAME7",
+        "STR_HAN_DEV_NAME8",
+        "STR_HAN_DEV_NAME9",
+        "STR_HAN_DEV_NAME10",
+        "STR_HAN_DEV_NAME11"
+      ]
+    },
+    {
+      "title": "STR_HAN_DESIGNER",
+      "names": [
+        "STR_HAN_DESIGNER_NAME",
+        "STR_HAN_DESIGNER_NAME2"
+      ]
+    },
+    {
+      "title": "STR_HAN_ARTIST",
+      "names": [
+        "STR_HAN_ARTIST_NAME"
+      ]
+    },
+    {
+      "title": "STR_HAN_QA",
+      "names": [
+        "STR_HAN_QA_NAME"
+      ]
+    },
+    {
+      "title": "STR_HAN_QAPM",
+      "names": [
+        "STR_HAN_QAPM_NAME"
+      ]
+    },
+    {
+      "title": "STR_HAN_QALEAD",
+      "names": [
+        "STR_HAN_QALEAD_NAME1"
+      ]
+    },
+    {
+      "title": "STR_HAN_TESTER",
+      "names": [
+        "STR_HAN_TESTER_NAME1",
+        "STR_HAN_TESTER_NAME2",
+        "STR_HAN_TESTER_NAME3",
+        "STR_HAN_TESTER_NAME4",
+        "STR_HAN_TESTER_NAME5",
+        "STR_HAN_TESTER_NAME6",
+        "STR_HAN_TESTER_NAME7",
+        "STR_HAN_TESTER_NAME8",
+        "STR_HAN_TESTER_NAME9",
+        "STR_HAN_TESTER_NAME10",
+        "STR_HAN_TESTER_NAME11"
+      ]
+    },
+    {
+      "title": "STR_HAN_SOUND_LEAD",
+      "names": [
+        "STR_HAN_SOUND_LEAD_NAME"
+      ]
+    },
+    {
+      "title": "STR_HAN_QASOUND",
+      "names": [
+        "STR_HAN_QASOUND_NAME1",
+        "STR_HAN_QASOUND_NAME2",
+        "STR_HAN_QASOUND_NAME3",
+        "STR_HAN_QASOUND_NAME4",
+        "STR_HAN_QASOUND_NAME5",
+        "STR_HAN_QASOUND_NAME6",
+        "STR_HAN_QASOUND_NAME7"
+      ]
+    },
+    {
+      "title": "STR_SAI_PRODUCER",
+      "names": [
+        "STR_SAI_PRODUCER_NAME"
+      ]
+    },
+    {
+      "title": "STR_SAI_LEAD_PROGRAMMER",
+      "names": [
+        "STR_SAI_LEAD_PROGRAMMER_NAME"
+      ]
+    },
+    {
+      "title": "STR_SAI_DEV",
+      "names": [
+        "STR_SAI_DEV_NAME1",
+        "STR_SAI_DEV_NAME2",
+        "STR_SAI_DEV_NAME3",
+        "STR_SAI_DEV_NAME4",
+        "STR_SAI_DEV_NAME5",
+        "STR_SAI_DEV_NAME6",
+        "STR_SAI_DEV_NAME7"
+      ]
+    },
+    {
+      "title": "STR_SAI_DESIGNER",
+      "names": [
+        "STR_SAI_DESIGNER_NAME1",
+        "STR_SAI_DESIGNER_NAME2"
+      ]
+    },
+    {
+      "title": "STR_SAI_ARTIST",
+      "names": [
+        "STR_SAI_ARTIST_NAME1",
+        "STR_SAI_ARTIST_NAME2"
+      ]
+    },
+    {
+      "title": "STR_SAI_QA",
+      "names": [
+        "STR_SAI_QA_NAME"
+      ]
+    },
+    {
+      "title": "STR_SAI_QAPM",
+      "names": [
+        "STR_SAI_QAPM_NAME"
+      ]
+    },
+    {
+      "title": "STR_SAI_QALEAD",
+      "names": [
+        "STR_SAI_QALEAD_NAME"
+      ]
+    },
+    {
+      "title": "STR_SAI_TESTER",
+      "names": [
+        "STR_SAI_TESTER_NAME1",
+        "STR_SAI_TESTER_NAME2",
+        "STR_SAI_TESTER_NAME3",
+        "STR_SAI_TESTER_NAME4",
+        "STR_SAI_TESTER_NAME5",
+        "STR_SAI_TESTER_NAME6",
+        "STR_SAI_TESTER_NAME7",
+        "STR_SAI_TESTER_NAME8",
+        "STR_SAI_TESTER_NAME9",
+        "STR_SAI_TESTER_NAME10",
+        "STR_SAI_TESTER_NAME11"
+      ]
+    },
+    {
+      "title": "STR_SAI_LEAD_SOUND_QA",
+      "names": [
+        "STR_SAI_LEAD_SOUND_QA_NAME"
+      ]
+    },
+    {
+      "title": "STR_SAI_SOUND_QA",
+      "names": [
+        "STR_SAI_SOUND_QA_NAME1",
+        "STR_SAI_SOUND_QA_NAME2"
+      ]
+    },
+    {
+      "title": "STR_JP_TEAM"
+    },
+    {
+      "title": "STR_JP_STUDIO_MANAGER",
+      "names": [
+        "STR_JP_STUDIO_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_JP_PRODUCTION_MANAGER",
+      "names": [
+        "STR_JP_PRODUCTION_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_JP_PRODUCER",
+      "names": [
+        "STR_JP_PRODUCER_NAME"
+      ]
+    },
+    {
+      "title": "STR_JP_LOC_LEAD",
+      "names": [
+        "STR_JP_LOC_LEAD_NAME"
+      ]
+    },
+    {
+      "title": "STR_JP_LOC",
+      "names": [
+        "STR_JP_LOC_NAME1",
+        "STR_JP_LOC_NAME2",
+        "STR_JP_LOC_NAME3",
+        "STR_JP_LOC_NAME4",
+        "STR_JP_LOC_NAME5",
+        "STR_JP_LOC_NAME6"
+      ]
+    },
+    {
+      "title": "STR_JP_QA_MANAGER",
+      "names": [
+        "STR_JP_QA_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_JP_QA_LEADS",
+      "names": [
+        "STR_JP_QA_LEADS_NAME1",
+        "STR_JP_QA_LEADS_NAME2"
+      ]
+    },
+    {
+      "title": "STR_JP_QA",
+      "names": [
+        "STR_JP_QA_NAME1",
+        "STR_JP_QA_NAME2",
+        "STR_JP_QA_NAME3",
+        "STR_JP_QA_NAME4",
+        "STR_JP_QA_NAME5",
+        "STR_JP_QA_NAME6",
+        "STR_JP_QA_NAME7",
+        "STR_JP_QA_NAME8",
+        "STR_JP_QA_NAME9",
+        "STR_JP_QA_NAME10",
+        "STR_JP_QA_NAME11"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_TEAM"
+    },
+    {
+      "title": "STR_WORLD_QA_MANAGER",
+      "names": [
+        "STR_WORLD_QA_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_MANAGERS",
+      "names": [
+        "STR_CLJ_QA_MANAGERS_NAME1",
+        "STR_CLJ_QA_MANAGERS_NAME2"
+      ]
+    },
+    {
+      "title": "STR_CLJ_SENIOR_QA_PROJECT_MANAGER1",
+      "names": [
+        "STR_CLJ_SENIOR_QA_PROJECT_MANAGER1_NAME_01",
+        "STR_CLJ_SENIOR_QA_PROJECT_MANAGER1_NAME_02"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_PROJECT_MANAGER",
+      "names": [
+        "STR_CLJ_QA_PROJECT_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_LEADS",
+      "names": [
+        "STR_CLJ_QA_LEADS_NAME1",
+        "STR_CLJ_QA_LEADS_NAME2",
+        "STR_CLJ_QA_LEADS_NAME3"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_SENIORS",
+      "names": [
+        "STR_CLJ_QA_SENIORS_NAME01",
+        "STR_CLJ_QA_SENIORS_NAME02",
+        "STR_CLJ_QA_SENIORS_NAME03",
+        "STR_CLJ_QA_SENIORS_NAME04",
+        "STR_CLJ_QA_SENIORS_NAME05",
+        "STR_CLJ_QA_SENIORS_NAME06"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA",
+      "names": [
+        "STR_CLJ_QA_NAME1",
+        "STR_CLJ_QA_NAME2",
+        "STR_CLJ_QA_NAME3",
+        "STR_CLJ_QA_NAME4",
+        "STR_CLJ_QA_NAME5",
+        "STR_CLJ_QA_NAME6",
+        "STR_CLJ_QA_NAME7",
+        "STR_CLJ_QA_NAME8",
+        "STR_CLJ_QA_NAME9",
+        "STR_CLJ_QA_NAME10",
+        "STR_CLJ_QA_NAME11",
+        "STR_CLJ_QA_NAME12",
+        "STR_CLJ_QA_NAME13",
+        "STR_CLJ_QA_NAME14",
+        "STR_CLJ_QA_NAME15"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_PROJECT_MANAGER2",
+      "names": [
+        "STR_CLJ_QA_PROJECT_MANAGER2_NAME1",
+        "STR_CLJ_QA_PROJECT_MANAGER2_NAME2"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_LEADS1",
+      "names": [
+        "STR_CLJ_QA_LEADS_NAME1_01",
+        "STR_CLJ_QA_LEADS_NAME1_02",
+        "STR_CLJ_QA_LEADS_NAME1_03"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_SENIORS_02",
+      "names": [
+        "STR_CLJ_QA_SENIORS_02_NAME01",
+        "STR_CLJ_QA_SENIORS_02_NAME02",
+        "STR_CLJ_QA_SENIORS_02_NAME03",
+        "STR_CLJ_QA_SENIORS_02_NAME04",
+        "STR_CLJ_QA_SENIORS_02_NAME05",
+        "STR_CLJ_QA_SENIORS_02_NAME06",
+        "STR_CLJ_QA_SENIORS_02_NAME07"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA1",
+      "names": [
+        "STR_CLJ_QA_NAME1_01",
+        "STR_CLJ_QA_NAME1_02",
+        "STR_CLJ_QA_NAME1_03",
+        "STR_CLJ_QA_NAME1_04",
+        "STR_CLJ_QA_NAME1_05",
+        "STR_CLJ_QA_NAME1_06",
+        "STR_CLJ_QA_NAME1_07",
+        "STR_CLJ_QA_NAME1_08",
+        "STR_CLJ_QA_NAME1_09",
+        "STR_CLJ_QA_NAME1_10",
+        "STR_CLJ_QA_NAME1_11",
+        "STR_CLJ_QA_NAME1_12",
+        "STR_CLJ_QA_NAME1_13",
+        "STR_CLJ_QA_NAME1_14",
+        "STR_CLJ_QA_NAME1_15",
+        "STR_CLJ_QA_NAME1_16",
+        "STR_CLJ_QA_NAME1_17",
+        "STR_CLJ_QA_NAME1_18",
+        "STR_CLJ_QA_NAME1_19",
+        "STR_CLJ_QA_NAME1_20",
+        "STR_CLJ_QA_NAME1_21",
+        "STR_CLJ_QA_NAME1_22",
+        "STR_CLJ_QA_NAME1_23",
+        "STR_CLJ_QA_NAME1_24",
+        "STR_CLJ_QA_NAME1_25",
+        "STR_CLJ_QA_NAME1_26",
+        "STR_CLJ_QA_NAME1_27"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_PROJECT_MANAGER3",
+      "names": [
+        "STR_CLJ_QA_PROJECT_MANAGER3_NAME_07"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA_SENIORS_03",
+      "names": [
+        "STR_CLJ_QA_SENIORS_03_NAME01",
+        "STR_CLJ_QA_SENIORS_03_NAME02"
+      ]
+    },
+    {
+      "title": "STR_CLJ_QA2",
+      "names": [
+        "STR_CLJ_QA_NAME1_02_01",
+        "STR_CLJ_QA_NAME1_02_02",
+        "STR_CLJ_QA_NAME1_02_03",
+        "STR_CLJ_QA_NAME1_02_04",
+        "STR_CLJ_QA_NAME1_02_05",
+        "STR_CLJ_QA_NAME1_02_06",
+        "STR_CLJ_QA_NAME1_02_07",
+        "STR_CLJ_QA_NAME1_02_08",
+        "STR_CLJ_QA_NAME1_02_09",
+        "STR_CLJ_QA_NAME1_02_10",
+        "STR_CLJ_QA_NAME1_02_11",
+        "STR_CLJ_QA_NAME1_02_12",
+        "STR_CLJ_QA_NAME1_02_13",
+        "STR_CLJ_QA_NAME1_02_14",
+        "STR_CLJ_QA_NAME1_02_15",
+        "STR_CLJ_QA_NAME1_02_16"
+      ]
+    },
+    {
+      "title": "STR_KR_TEAM"
+    },
+    {
+      "title": "STR_KR_STUDIO_MANAGER",
+      "names": [
+        "STR_KR_STUDIO_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_KR_PRODUCER",
+      "names": [
+        "STR_KR_PRODUCER_NAME"
+      ]
+    },
+    {
+      "title": "STR_KR_QA_MANAGER",
+      "names": [
+        "STR_KR_QA_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_KR_LOC_LEAD",
+      "names": [
+        "STR_KR_LOC_LEAD_NAME"
+      ]
+    },
+    {
+      "title": "STR_KR_LOC",
+      "names": [
+        "STR_KR_LOC_NAME1",
+        "STR_KR_LOC_NAME2",
+        "STR_KR_LOC_NAME3"
+      ]
+    },
+    {
+      "title": "STR_KR_QA_LEAD",
+      "names": [
+        "STR_KR_QA_LEAD_NAME1",
+        "STR_KR_QA_LEAD_NAME2"
+      ]
+    },
+    {
+      "title": "STR_KR_QA_TESTER",
+      "names": [
+        "STR_KR_QA_TESTER_NAME1",
+        "STR_KR_QA_TESTER_NAME2",
+        "STR_KR_QA_TESTER_NAME3",
+        "STR_KR_QA_TESTER_NAME4",
+        "STR_KR_QA_TESTER_NAME5",
+        "STR_KR_QA_TESTER_NAME6",
+        "STR_KR_QA_TESTER_NAME7"
+      ]
+    },
+    {
+      "title": "STR_WORLD_ART_TEAM",
+      "names": [
+        "STR_WORLD_ART_TEAM_NAME1",
+        "STR_WORLD_ART_TEAM_NAME2"
+      ]
+    },
+    {
+      "title": "STR_SOF_QA_TEAM"
+    },
+    {
+      "title": "STR_SOF_QA_MANAGER",
+      "names": [
+        "STR_SOF_QA_MANAGER_NAME"
+      ]
+    },
+    {
+      "title": "STR_SOF_QA_PROJECT_MANAGER",
+      "names": [
+        "STR_SOF_QA_PROJECT_MANAGER_NAME_01",
+        "STR_SOF_QA_PROJECT_MANAGER_NAME_02"
+      ]
+    },
+    {
+      "title": "STR_SOF_QA_LEADS",
+      "names": [
+        "STR_SOF_QA_LEADS_NAME1",
+        "STR_SOF_QA_LEADS_NAME2",
+        "STR_SOF_QA_LEADS_NAME3",
+        "STR_SOF_QA_LEADS_NAME4"
+      ]
+    },
+    {
+      "title": "STR_SOF_QA_SENIORS",
+      "names": [
+        "STR_SOF_QA_SENIORS_NAME01",
+        "STR_SOF_QA_SENIORS_NAME02",
+        "STR_SOF_QA_SENIORS_NAME03",
+        "STR_SOF_QA_SENIORS_NAME04",
+        "STR_SOF_QA_SENIORS_NAME05"
+      ]
+    },
+    {
+      "title": "STR_SOF_QA",
+      "names": [
+        "STR_SOF_QA_NAME1",
+        "STR_SOF_QA_NAME2",
+        "STR_SOF_QA_NAME3",
+        "STR_SOF_QA_NAME4",
+        "STR_SOF_QA_NAME5",
+        "STR_SOF_QA_NAME6",
+        "STR_SOF_QA_NAME7",
+        "STR_SOF_QA_NAME8",
+        "STR_SOF_QA_NAME9",
+        "STR_SOF_QA_NAME10",
+        "STR_SOF_QA_NAME11",
+        "STR_SOF_QA_NAME12",
+        "STR_SOF_QA_NAME13",
+        "STR_SOF_QA_NAME14",
+        "STR_SOF_QA_NAME15",
+        "STR_SOF_QA_NAME16",
+        "STR_SOF_QA_NAME17",
+        "STR_SOF_QA_NAME18",
+        "STR_SOF_QA_NAME19",
+        "STR_SOF_QA_NAME20",
+        "STR_SOF_QA_NAME21",
+        "STR_SOF_QA_NAME22",
+        "STR_SOF_QA_NAME23",
+        "STR_SOF_QA_NAME24",
+        "STR_SOF_QA_NAME25",
+        "STR_SOF_QA_NAME26",
+        "STR_SOF_QA_NAME27",
+        "STR_SOF_QA_NAME28",
+        "STR_SOF_QA_NAME29",
+        "STR_SOF_QA_NAME30"
+      ]
+    },
+    {
+      "title": "STR_BI_TRACKING"
+    },
+    {
+      "title": "STR_BI_QA_MANAGER",
+      "names": [
+        "STR_BI_QA_MANAGER_NAME1"
+      ]
+    },
+    {
+      "title": "STR_BI_QA_STUDIO_LEAD",
+      "names": [
+        "STR_BI_QA_STUDIO_LEAD_NAME1",
+        "STR_BI_QA_STUDIO_LEAD_NAME2",
+        "STR_BI_QA_STUDIO_LEAD_NAME3",
+        "STR_BI_QA_STUDIO_LEAD_NAME4"
+      ]
+    },
+    {
+      "title": "STR_BI_QA_LEAD",
+      "names": [
+        "STR_CLJ_BI_QA_LEAD_NAME1",
+        "STR_CLJ_BI_QA_LEAD_NAME2",
+        "STR_CLJ_BI_QA_LEAD_NAME3",
+        "STR_CLJ_BI_QA_LEAD_NAME4",
+        "STR_CLJ_BI_QA_LEAD_NAME5",
+        "STR_CLJ_BI_QA_LEAD_NAME6",
+        "STR_CLJ_BI_QA_LEAD_NAME7"
+      ]
+    },
+    {
+      "title": "STR_BI_QA_SENIOR_TESTER",
+      "names": [
+        "STR_BI_QA_SENIOR_TESTER_NAME01",
+        "STR_BI_QA_SENIOR_TESTER_NAME02",
+        "STR_BI_QA_SENIOR_TESTER_NAME03",
+        "STR_BI_QA_SENIOR_TESTER_NAME04",
+        "STR_BI_QA_SENIOR_TESTER_NAME05",
+        "STR_BI_QA_SENIOR_TESTER_NAME06",
+        "STR_BI_QA_SENIOR_TESTER_NAME07"
+      ]
+    },
+    {
+      "title": "STR_BI_QA_TESTER",
+      "names": [
+        "STR_BI_QA_TESTER_NAME01",
+        "STR_BI_QA_TESTER_NAME02",
+        "STR_BI_QA_TESTER_NAME03",
+        "STR_BI_QA_TESTER_NAME04",
+        "STR_BI_QA_TESTER_NAME05",
+        "STR_BI_QA_TESTER_NAME06",
+        "STR_BI_QA_TESTER_NAME07",
+        "STR_BI_QA_TESTER_NAME08",
+        "STR_BI_QA_TESTER_NAME09",
+        "STR_BI_QA_TESTER_NAME10",
+        "STR_BI_QA_TESTER_NAME11",
+        "STR_BI_QA_TESTER_NAME12",
+        "STR_BI_QA_TESTER_NAME13",
+        "STR_BI_QA_TESTER_NAME14",
+        "STR_BI_QA_TESTER_NAME15",
+        "STR_BI_QA_TESTER_NAME16",
+        "STR_BI_QA_TESTER_NAME17",
+        "STR_BI_QA_TESTER_NAME18",
+        "STR_BI_QA_TESTER_NAME19",
+        "STR_BI_QA_TESTER_NAME20",
+        "STR_BI_QA_TESTER_NAME21",
+        "STR_BI_QA_TESTER_NAME22",
+        "STR_BI_QA_TESTER_NAME23",
+        "STR_BI_QA_TESTER_NAME24",
+        "STR_BI_QA_TESTER_NAME25",
+        "STR_BI_QA_TESTER_NAME26",
+        "STR_BI_QA_TESTER_NAME27",
+        "STR_BI_QA_TESTER_NAME28",
+        "STR_BI_QA_TESTER_NAME29",
+        "STR_BI_QA_TESTER_NAME30",
+        "STR_BI_QA_TESTER_NAME31",
+        "STR_BI_QA_TESTER_NAME32",
+        "STR_BI_QA_TESTER_NAME33",
+        "STR_BI_QA_TESTER_NAME34",
+        "STR_BI_QA_TESTER_NAME35",
+        "STR_BI_QA_TESTER_NAME36",
+        "STR_BI_QA_TESTER_NAME37",
+        "STR_BI_QA_TESTER_NAME38",
+        "STR_BI_QA_TESTER_NAME39",
+        "STR_BI_QA_TESTER_NAME40"
+      ]
+    },
+    {
+      "title": "STR_PALATINO"
+    },
+    {
+      "title": "STR_CANONICAL"
+    },
+    {
+      "title": "STR_JP_FONT"
+    },
+    {
+      "title": "STR_TH_FONT"
+    },
+    {
+      "title": "STR_ENGINE"
+    },
+    {
+      "title": "STR_CREDITS_THE_END"
+    },
+    {
+      "title": "STR_CREDITS_THE_END1"
+    }
+  ]
+}

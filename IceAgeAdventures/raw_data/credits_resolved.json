@@ -1,0 +1,1230 @@
+{
+  "credits": [
+    {
+      "title": "Ice Age Adventures"
+    },
+    {
+      "title": "INFO: www.gameloft.com"
+    },
+    {
+      "title": "CREDITS"
+    },
+    {
+      "title": "STR_FOX"
+    },
+    {
+      "title": "Executive Producers",
+      "names": [
+        "Julie Beaugrand",
+        "Francois Gerner"
+      ]
+    },
+    {
+      "title": "Auckland Studio"
+    },
+    {
+      "title": "Managing Director",
+      "names": [
+        "Patrick Wagner"
+      ]
+    },
+    {
+      "title": "Technical Director",
+      "names": [
+        "Daniel Stephens"
+      ]
+    },
+    {
+      "title": "Art Directors",
+      "names": [
+        "Jonathan Dower",
+        "Christopher Gorham"
+      ]
+    },
+    {
+      "title": "Design Director",
+      "names": [
+        "Greg Herboek "
+      ]
+    },
+    {
+      "title": "Production Director",
+      "names": [
+        "Trevor Gamon"
+      ]
+    },
+    {
+      "title": "Principal Producer -- Creation",
+      "names": [
+        "Gustav Seymore"
+      ]
+    },
+    {
+      "title": "STR_PRINCIPAL_PRODUCER_PHASE_2",
+      "names": [
+        "Tony Takoushi"
+      ]
+    },
+    {
+      "title": "Principal Designer",
+      "names": [
+        "Fawzi Mesmar"
+      ]
+    },
+    {
+      "title": "Principal Environment Artist",
+      "names": [
+        "Pat Dunal"
+      ]
+    },
+    {
+      "title": "Principal 2D Artist",
+      "names": [
+        "Matt Gretton"
+      ]
+    },
+    {
+      "title": "Principal Animator",
+      "names": [
+        "Jason Tassell"
+      ]
+    },
+    {
+      "title": "Principal Character Artist",
+      "names": [
+        "Soo-Ling Lyle Tassell"
+      ]
+    },
+    {
+      "title": "Producer",
+      "names": [
+        "Ellen Jurik"
+      ]
+    },
+    {
+      "title": "Android/W8 Producer",
+      "names": [
+        "Marie-Laure Maurannes"
+      ]
+    },
+    {
+      "title": "Lead Game Designer",
+      "names": [
+        "Jerome Kelsey"
+      ]
+    },
+    {
+      "title": "Designer",
+      "names": [
+        "Cliff Kamarga"
+      ]
+    },
+    {
+      "title": "Game Economy Designer",
+      "names": [
+        "Julien Le Cadre"
+      ]
+    },
+    {
+      "title": "Writer",
+      "names": [
+        "Sam Gill"
+      ]
+    },
+    {
+      "title": "Lead Programmers",
+      "names": [
+        "Didier Pujol",
+        "Jared Watt",
+        "Vaughan Sanders "
+      ]
+    },
+    {
+      "title": "Programmers",
+      "names": [
+        "Evgeny Yashin",
+        "Daniel Barry",
+        "Asif Memon",
+        "Vijay Thirukonda",
+        "Praveen Babu J D",
+        "Li Kokwah",
+        "Bryce Booth",
+        "Will Baker",
+        "Roy Lye",
+        "Andrew McArthur",
+        "William McVicar",
+        "Andrey Pavlov"
+      ]
+    },
+    {
+      "title": "Lead Engine Programmer",
+      "names": [
+        "Ryan Anderson"
+      ]
+    },
+    {
+      "title": "Engine Programmers",
+      "names": [
+        "Eugene Goh",
+        "Valeriy Lashmanov",
+        "Joshua Camille",
+        "Liam De Koster-Kjaer",
+        "Antonio Lattanzio",
+        "Christophe Le Bouil",
+        "Altair Martinez",
+        "William McVicar"
+      ]
+    },
+    {
+      "title": "Lead Online Programmer",
+      "names": [
+        "Jonathan Lawrence"
+      ]
+    },
+    {
+      "title": "Online Programmers",
+      "names": [
+        "Michael Bell",
+        "Rong Yang",
+        "Frank Liu",
+        "Thomas Gomes",
+        "Vladimir Semenov"
+      ]
+    },
+    {
+      "title": "Programming Special Thanks",
+      "names": [
+        "Aaron Stafford",
+        "Nicholas Christian",
+        "Sean Flannigan",
+        "Didier Pujol",
+        "Igor Krushch"
+      ]
+    },
+    {
+      "title": "Lead Artists",
+      "names": [
+        "Steven Tramacchi"
+      ]
+    },
+    {
+      "title": "Lead Technical Artist",
+      "names": [
+        "Caroline Jeffries"
+      ]
+    },
+    {
+      "title": "Technical Artist",
+      "names": [
+        "Alexey Botkov"
+      ]
+    },
+    {
+      "title": "Junior Technical Artist",
+      "names": [
+        "Daniel Hoogland"
+      ]
+    },
+    {
+      "title": "Senior Environment Artist",
+      "names": [
+        "Garreth King"
+      ]
+    },
+    {
+      "title": "Environment Artists",
+      "names": [
+        "Xiao Tian",
+        "Anna Ewing",
+        "Bikram Kshetrimayum",
+        "Regan Music"
+      ]
+    },
+    {
+      "title": "Lead Character Artists",
+      "names": [
+        "Xinbo Yang"
+      ]
+    },
+    {
+      "title": "Character Artists",
+      "names": [
+        "Kazuko Nishitani",
+        "Adi Potgieter",
+        "Paul Andrews",
+        "Andrew Westwood"
+      ]
+    },
+    {
+      "title": "Animators",
+      "names": [
+        "Nick Smith",
+        "Samuel Jenks",
+        "Craig Eickhoff",
+        "Mike Paech",
+        "Katherine Naeher"
+      ]
+    },
+    {
+      "title": "Concept Artist",
+      "names": [
+        "Sam Yang"
+      ]
+    },
+    {
+      "title": "Lead UI Artist",
+      "names": [
+        "Gregor Czaykowski"
+      ]
+    },
+    {
+      "title": "UI Artists",
+      "names": [
+        "Jano Vesina",
+        "Haneen Fahmi"
+      ]
+    },
+    {
+      "title": "Additional Art",
+      "names": [
+        "Dean Stolpman",
+        "Kun Peng Wang",
+        "Anton Tenitsky",
+        "Tommy Zhou",
+        "Karinga Wells",
+        "Sean Gush"
+      ]
+    },
+    {
+      "title": "Local QA"
+    },
+    {
+      "title": "Quality Assurance Lead",
+      "names": [
+        "Nickolas Gardner "
+      ]
+    },
+    {
+      "title": "Quality Assurance",
+      "names": [
+        "Fiona Barnes",
+        "Sandeep Thumu",
+        "Raziq Shaikh",
+        "Keilan Irvine",
+        "Carl Leducq",
+        "Brandon Dawson",
+        "Reef Bates",
+        "Sandhiya Muthukrishnan",
+        "Scott Emery"
+      ]
+    },
+    {
+      "title": "STR_WORLD_GED_MANAGER",
+      "names": [
+        "Diego Barragan"
+      ]
+    },
+    {
+      "title": "STR_WORLD_GED_COORDINATOR",
+      "names": [
+        "Victor Ortiz"
+      ]
+    },
+    {
+      "title": "STR_CUSTOMER_XP_DESIGNER_LEAD",
+      "names": [
+        "Lucy Hoult"
+      ]
+    },
+    {
+      "title": "Customer Experience Designer",
+      "names": [
+        "Oliver Dallas"
+      ]
+    },
+    {
+      "title": "Business Performance Managers",
+      "names": [
+        "Joey Chen",
+        "Vivien Oesterle"
+      ]
+    },
+    {
+      "title": "Business Performance Director",
+      "names": [
+        "Cecile Hemery"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "names": [
+        "Deepak Garg"
+      ]
+    },
+    {
+      "title": "Global Group Marketing Manager",
+      "names": [
+        "Natalia Cyluk"
+      ]
+    },
+    {
+      "title": "STR_GLOBAL_PRODUCT_MKT_MANAGER",
+      "names": [
+        "Gary Germain"
+      ]
+    },
+    {
+      "title": "Game Community Manager",
+      "names": [
+        "Laetitia Bricout"
+      ]
+    },
+    {
+      "title": "Human Resources",
+      "names": [
+        "Cris Zamudio",
+        "Anggia Bertantus",
+        "Laureen Dory",
+        "Luma Ramadam ",
+        "Mignonne Rodrigues",
+        "Hannah Laird ",
+        "Jay Fasavalu"
+      ]
+    },
+    {
+      "title": "IT Support",
+      "names": [
+        "Nick Duff",
+        "Nick Claasen",
+        "Joshua Thomas"
+      ]
+    },
+    {
+      "title": "Localization/Tracking Analysts",
+      "names": [
+        "Phoebe Zhong",
+        "Sandeep Reddy Thumu",
+        "Cecile Daguin",
+        "Raziq Shaikh"
+      ]
+    },
+    {
+      "title": "Localization Manager",
+      "names": [
+        "Alexis Green-Painchaud"
+      ]
+    },
+    {
+      "title": "Localization Coordinators",
+      "names": [
+        "Alicja Buffa",
+        "Fred Leung",
+        "Oskar Matzke",
+        "Marianne Marcel"
+      ]
+    },
+    {
+      "title": "Localization",
+      "names": [
+        "Owen Weiss",
+        "Timothy LeClair",
+        "Angela Roberts",
+        "Jana van Geest",
+        "Chelsey Lam"
+      ]
+    },
+    {
+      "title": "Localization Bug Specialists",
+      "names": [
+        "Frederic Moreau",
+        "Elisa Troccoli",
+        "Eric Millette"
+      ]
+    },
+    {
+      "title": "Audio Director",
+      "names": [
+        "Arnaud Galand"
+      ]
+    },
+    {
+      "title": "Music",
+      "names": [
+        "Alexandre Jacob"
+      ]
+    },
+    {
+      "title": "Sound Design",
+      "names": [
+        "Bart Klepka"
+      ]
+    },
+    {
+      "title": "Additional Sound Design",
+      "names": [
+        "David Jalbert",
+        "Scott Shaw"
+      ]
+    },
+    {
+      "title": "Voice-Over Manager",
+      "names": [
+        "Jason Cushing"
+      ]
+    },
+    {
+      "title": "Casting and Production",
+      "names": [
+        "SomaTone Interactive Inc."
+      ]
+    },
+    {
+      "title": "Voice-Over Producer ",
+      "names": [
+        "Ben Brown"
+      ]
+    },
+    {
+      "title": "Talent Coordinator",
+      "names": [
+        "Ben Brown"
+      ]
+    },
+    {
+      "title": "Voice-Over Director",
+      "names": [
+        "Nick Thomas "
+      ]
+    },
+    {
+      "title": "Actors",
+      "names": [
+        "Sid -- John Leguizamo",
+        "Diego -- Denis Leary",
+        "Manfred -- Ray Romano"
+      ]
+    },
+    {
+      "title": "Herd Kids",
+      "names": [
+        "Diamond White",
+        "Tyler Merna",
+        "Riley Stewart "
+      ]
+    },
+    {
+      "title": "Cover Art Director",
+      "names": [
+        "Gael Leprevost"
+      ]
+    },
+    {
+      "title": "Art Icon Producer",
+      "names": [
+        "Eva Prada"
+      ]
+    },
+    {
+      "title": "Cover Artists",
+      "names": [
+        "David Laguens",
+        "Eduardo Herrera"
+      ]
+    },
+    {
+      "title": "World Audio Technical Manager",
+      "names": [
+        "Ulrich Frantz"
+      ]
+    },
+    {
+      "title": "Lead Sound QA",
+      "names": [
+        "Gabriel Boivin-Simard"
+      ]
+    },
+    {
+      "title": "Sound QA",
+      "names": [
+        "Veronique Tremblay",
+        "Francois Suter",
+        "Mathieu Cabot",
+        "Laurence Berard-Mondou",
+        "Sebastien Clermont",
+        "Emma Brossard"
+      ]
+    },
+    {
+      "title": "VIETNAMESE TEAM"
+    },
+    {
+      "title": "Hanoi Studio"
+    },
+    {
+      "title": "Studio Manager",
+      "names": [
+        "Eric Lux"
+      ]
+    },
+    {
+      "title": "Lead Producer",
+      "names": [
+        "Arthur Michoux",
+        "Sebastien Angulo"
+      ]
+    },
+    {
+      "title": "Producer",
+      "names": [
+        "Christian Kündig",
+        "Le Ngoc Hung"
+      ]
+    },
+    {
+      "title": "Studio Lead Programmer",
+      "names": [
+        "Dinh Van Tien"
+      ]
+    },
+    {
+      "title": "Lead Programmer",
+      "names": [
+        "Nguyen Huy Dung",
+        "Tran Tuan Diep"
+      ]
+    },
+    {
+      "title": "Programmers",
+      "names": [
+        "Nguyen Huu Bang",
+        "Nguyen Thi Xuyen",
+        "Giang Viet Hung",
+        "Ngo Duc Hai",
+        "Nguyen Hoai Nam",
+        "Tran Viet Dung",
+        "Dao Ba Duy",
+        "Vu Van Tu",
+        "Nguyen Khac Hung",
+        "Nguyen Ba Dao",
+        "To Van Trung"
+      ]
+    },
+    {
+      "title": "Designer",
+      "names": [
+        "Nguyen Quoc  Hoan",
+        "Nguyen Trung Hieu"
+      ]
+    },
+    {
+      "title": "3D Artist",
+      "names": [
+        "Hoang Thi Lien"
+      ]
+    },
+    {
+      "title": "QA Manager",
+      "names": [
+        "Nguyen Truong Dinh"
+      ]
+    },
+    {
+      "title": "QA Project Manager",
+      "names": [
+        "Dang Quang Dung"
+      ]
+    },
+    {
+      "title": "Quality Assurance Lead",
+      "names": [
+        "Thai Anh Tu"
+      ]
+    },
+    {
+      "title": "QA Testers",
+      "names": [
+        "Nguyen Bao Khanh",
+        "Pham Trung Hieu",
+        "Nguyen Duc Lam",
+        "Bui Dang Nguyen Khoi",
+        "Vu Hong Hanh",
+        "Tran Xuan Hai",
+        "Le Truong Giang",
+        "Nguyen Van Dai",
+        "Tran Viet Duc",
+        "Vu Quang Hung",
+        "Ngo Dinh Quang"
+      ]
+    },
+    {
+      "title": "Lead Sound QA",
+      "names": [
+        "Nguyen Thanh Dat"
+      ]
+    },
+    {
+      "title": "Sound QA",
+      "names": [
+        "Nguyen Thi Chi",
+        "Hoang Thi Thanh Nga",
+        "Nguyen Xuan Quang",
+        "Vu Manh Quan",
+        "Nguyen Duy Duc",
+        "Dao Huy Tien",
+        "Nguyen Thu Hien"
+      ]
+    },
+    {
+      "title": "PRODUCER",
+      "names": [
+        "Phan Hai Trieu"
+      ]
+    },
+    {
+      "title": "LEAD PROGRAMMER",
+      "names": [
+        "Vo Van Khoa"
+      ]
+    },
+    {
+      "title": "PROGRAMMER",
+      "names": [
+        "Truong Quoc Chien",
+        "Nguyen Nhu Viet",
+        "Le Nguyen Giap",
+        "Dao Huu Long",
+        "Bui Tran Hoat",
+        "Pham Truong Tien Sy",
+        "Tran Duy Khanh"
+      ]
+    },
+    {
+      "title": "GRAPHIC DESIGNER",
+      "names": [
+        "Le Hung Ba",
+        "Luong Thi Thuy Trang"
+      ]
+    },
+    {
+      "title": "3D ARTIST",
+      "names": [
+        "Le Vo Dung",
+        "Nguyen Kim Minh Dang"
+      ]
+    },
+    {
+      "title": "QA STUDIO MANAGER",
+      "names": [
+        "Nguyen Le Minh Trieu"
+      ]
+    },
+    {
+      "title": "QA PROJECT MANAGER",
+      "names": [
+        "Ta Phu Cuong"
+      ]
+    },
+    {
+      "title": "QA LEAD",
+      "names": [
+        "Nguyen Tran Thuyen"
+      ]
+    },
+    {
+      "title": "QA",
+      "names": [
+        "Pham Ngoc Khanh",
+        "Le Hai Dang",
+        "Tran Nhat Gia An",
+        "Le Viet Khoi",
+        "Tran Dinh Duong",
+        "Thach Ngoc Thien",
+        "Vu Xuan Anh",
+        "Nguyen Minh Thanh",
+        "Huynh Thi Truc Linh",
+        "Tran Trong Ha Binh",
+        "Ho Nguyen Hoang Lam"
+      ]
+    },
+    {
+      "title": "LEAD SOUND QA",
+      "names": [
+        "Huynh Tuan Kiet"
+      ]
+    },
+    {
+      "title": "SOUND QA",
+      "names": [
+        "Ta Tuan Anh",
+        "Hoang Duong"
+      ]
+    },
+    {
+      "title": "Japan Team"
+    },
+    {
+      "title": "Studio Manager",
+      "names": [
+        "Camille Houssais"
+      ]
+    },
+    {
+      "title": "Production Manager",
+      "names": [
+        "Thibault Beuve"
+      ]
+    },
+    {
+      "title": "Producer",
+      "names": [
+        "Christophe Couderq"
+      ]
+    },
+    {
+      "title": "Localization Lead",
+      "names": [
+        "Chihomi Sasaki"
+      ]
+    },
+    {
+      "title": "Localization",
+      "names": [
+        "Keigo Yoshida",
+        "Wakako Ito",
+        "Serina Nishioka",
+        "Kaori Imamura",
+        "Miho Higuchi",
+        "Keiko Nokubi"
+      ]
+    },
+    {
+      "title": "QA Manager",
+      "names": [
+        "Akane Kirimoto"
+      ]
+    },
+    {
+      "title": "Quality Assurance Leads",
+      "names": [
+        "Aya Sakaue",
+        "Yusaku Minamisawa"
+      ]
+    },
+    {
+      "title": "Quality Assurance",
+      "names": [
+        "Minami Uekusa",
+        "Kazuyuki Tsuji",
+        "Takaaki Suzuki",
+        "Wataru Sato",
+        "Yoko Miyashita",
+        "Tan Tran Duy",
+        "Anh Bui Phuc",
+        "Chi Nguyen Tran Lan",
+        "Hien Dinh Thi",
+        "Chen Chen",
+        "Tingting Liu"
+      ]
+    },
+    {
+      "title": "CLJ QA Team"
+    },
+    {
+      "title": "World QA Manager",
+      "names": [
+        "Nicusor Cojocaru"
+      ]
+    },
+    {
+      "title": "QA Managers",
+      "names": [
+        "Simion Dordea",
+        "Nicolae Octavian Nicoara"
+      ]
+    },
+    {
+      "title": "QA Senior Project Managers",
+      "names": [
+        "Daniel Oprean",
+        "Claudiu Adrian Tecsa"
+      ]
+    },
+    {
+      "title": "QA Project Manager",
+      "names": [
+        "Ruxandra Nicolescu"
+      ]
+    },
+    {
+      "title": "Quality Assurance Leads",
+      "names": [
+        "Diana Laura Copindean",
+        "Mihai Ninu",
+        "Andrei Liviu Derevlean"
+      ]
+    },
+    {
+      "title": "Quality Assurance Seniors",
+      "names": [
+        "Nicoleta Timis",
+        "Aurelian Remus Ujica",
+        "Alexandru Pavilcu",
+        "Teodora Alexandra Nicoara",
+        "Sergiu Adrian Marginean",
+        "Adrian Pop"
+      ]
+    },
+    {
+      "title": "Quality Assurance",
+      "names": [
+        "Alexandru Bogdan Rosu",
+        "Alexandru Cristian Timoce",
+        "Alpar Laszlo Kovacs",
+        "Amalia Cosmina Borbely",
+        "Gabriel Hajdu",
+        "Horatiu Claudiu Gorgan",
+        "Ildiko Etelka Kerekes",
+        "Ionut Rob",
+        "Ionut Vlad Popa",
+        "Mihai Szekeres",
+        "Mihai Tiberiu Ionce",
+        "Radu Tirnovan",
+        "Sergiu Adrian Marginean",
+        "Virginia Anca Oprean",
+        "Norbert Zsolt Balazs"
+      ]
+    },
+    {
+      "title": "QA Project Managers",
+      "names": [
+        "Claudiu Adrian Tecsa",
+        "Adrian Liviu Cristian"
+      ]
+    },
+    {
+      "title": "Quality Assurance Leads",
+      "names": [
+        "Mihai Florin Mesesan",
+        "Catana Catalin",
+        "Hunor Aron Hosszu"
+      ]
+    },
+    {
+      "title": "Quality Assurance Seniors",
+      "names": [
+        "Sergiu Dan Radu",
+        "Vlad Marchis",
+        "Sorin Mitrache",
+        "Laszlo Kiss",
+        "Adela Camelia Moldovan",
+        "Adrian Cosmin Lazar",
+        "Timis Alexandru Mihai"
+      ]
+    },
+    {
+      "title": "Quality Assurance",
+      "names": [
+        "Ovidiu Valentin Cuesdeanu",
+        "George Galan",
+        "Maria Patarniche",
+        "Cristina Maria Lazaroae",
+        "Mircea Adrian Panfil",
+        "Beatrix Yvett Bako",
+        "Rares Mihai Avram",
+        "Pop Adrian",
+        "Alexandra Cioba",
+        "Oana Valentina Ludusan",
+        "Mircea Dan Oltean",
+        "Alexandru Baican",
+        "Bogdan Fat Alexandru",
+        "Boros Ciprian Ionut",
+        "Catarig Maria Sorina",
+        "Chis Vasile",
+        "Ciprian Vlad Tarnavean",
+        "Cristian Dan Baica",
+        "Ionut Daniel Boha",
+        "Levente Sacal",
+        "Macovei Doru Alexandru",
+        "Maier Georgiana Roxana",
+        "Rebrisorean Vasile Nicolae",
+        "Sabina Sveica",
+        "Silviu Marian Curuciuc",
+        "Somesan Pavel Flaviu",
+        "Teofil Pasca"
+      ]
+    },
+    {
+      "title": "QA Project Manager",
+      "names": [
+        "Alexandru Moldovan"
+      ]
+    },
+    {
+      "title": "Quality Assurance Seniors",
+      "names": [
+        "Toth Denis Adrian",
+        "Uifalean Gabriel"
+      ]
+    },
+    {
+      "title": "Quality Assurance",
+      "names": [
+        "Andreca Calin Vasile",
+        "Astilean Andrei Florin",
+        "Barabasy Ervin",
+        "Candrea Bozga Laurentiu",
+        "Chis Bogdan",
+        "Furdui George Paul",
+        "Ginfalean Razvan",
+        "Kerekes Ildiko Etelka",
+        "Lupu Sebastian Mircea",
+        "Marcian David Vlad",
+        "Munteanu Marius Dan",
+        "Paun Oana",
+        "Platon Dragos",
+        "Sabo Sebastian",
+        "Severin Adrian Nicolae",
+        "Tobias Bulcsu Zsolt"
+      ]
+    },
+    {
+      "title": "Korea Team"
+    },
+    {
+      "title": "Studio Manager",
+      "names": [
+        "Taeil Kim"
+      ]
+    },
+    {
+      "title": "Producer",
+      "names": [
+        "Kihoon Kim"
+      ]
+    },
+    {
+      "title": "QA Manager",
+      "names": [
+        "Seongjoon Lee"
+      ]
+    },
+    {
+      "title": "Localization Lead",
+      "names": [
+        "Semin Jeon"
+      ]
+    },
+    {
+      "title": "Localization",
+      "names": [
+        "Yuna Park",
+        "Cheolbeom Jeon",
+        "Jiyoon Lee"
+      ]
+    },
+    {
+      "title": "QA Leads",
+      "names": [
+        "Hyesung Ryu",
+        "Moran Jung"
+      ]
+    },
+    {
+      "title": "QA Testers",
+      "names": [
+        "Minji Kim",
+        "Jinwoo Lee",
+        "Hyunjin Lee",
+        "Minsuk Kim ",
+        "Yukyoung Kim",
+        "Minji Choi",
+        "Youngjoo Lee"
+      ]
+    },
+    {
+      "title": "World Art Team (Barcelona)",
+      "names": [
+        "Gwenael Heliou",
+        "Juri Pratesi"
+      ]
+    },
+    {
+      "title": "SOF QA Team"
+    },
+    {
+      "title": "QA Manager",
+      "names": [
+        "Martin Tsenov"
+      ]
+    },
+    {
+      "title": "QA Project Managers",
+      "names": [
+        "Gergana Pachalieva",
+        "Mihai Chitanu"
+      ]
+    },
+    {
+      "title": "Quality Assurance Leads",
+      "names": [
+        "Anton Spirin",
+        "Ivan Marinov",
+        "Tsvetelina Yurukova",
+        "Martin \"Trixter\" Mitrev"
+      ]
+    },
+    {
+      "title": "Quality Assurance Seniors",
+      "names": [
+        "Hristina Nikolova",
+        "Ivan Peternac",
+        "Plamena Ilieva",
+        "Nikolay Yotkov Yotov",
+        "Viktor Stankov"
+      ]
+    },
+    {
+      "title": "Quality Assurance",
+      "names": [
+        "Aleksandar Tsankov",
+        "Angel Iliev",
+        "Bogomil Kachamachkov",
+        "Boyan Kirov",
+        "Damyan Penchev",
+        "Dimitar Dimitrov",
+        "Galin Iliev",
+        "Georgi Lumbev",
+        "Georgi Dimitrov",
+        "Ivan Mihaylov",
+        "Ivan Voulpe",
+        "Kaloyan Zlatanov",
+        "Kiril Lambrev",
+        "Konstantin Maleev",
+        "Konstantin Tyankov",
+        "Martin Nikolov",
+        "Martin Tsakov",
+        "Milan Kirilov",
+        "Miroslav Gruev",
+        "Miryana Nyagolova",
+        "Nikolay Lichev",
+        "Nikolay Yotov",
+        "Nguyen Ngan",
+        "Plamen Daskalov",
+        "Shteliyan Shiderov",
+        "Stanislav Slavov",
+        "Stoyan Yonchovski",
+        "Teodor Aleksiev",
+        "Ventsi Petrov",
+        "Veselin Stamenov"
+      ]
+    },
+    {
+      "title": "QA Tracking Team"
+    },
+    {
+      "title": "STR_BI_QA_MANAGER",
+      "names": [
+        "Victor Catalin Raicu"
+      ]
+    },
+    {
+      "title": "STR_BI_QA_STUDIO_LEAD",
+      "names": [
+        "Carolina Angelica Cretu",
+        "Dumitru Daniel Paraschiv",
+        "Gabriela Sorina Sandu",
+        "Stefan Vinasi"
+      ]
+    },
+    {
+      "title": "Business Intelligence QA Leads",
+      "names": [
+        "Antonio Norbert Szlobodnic",
+        "Emanuela Lavinia Sandu",
+        "Florin Calin Badescu",
+        "Alexandru \"Cradle\" Dongo",
+        "Andrei Ionut Terec",
+        "Kinga Eva Pop",
+        "Mihai Smeu-Mare"
+      ]
+    },
+    {
+      "title": "STR_BI_QA_SENIOR_TESTER",
+      "names": [
+        "Bogdan Vasile Logigan",
+        "Alexandru Bogdan Stan",
+        "Catalin-Mirel Chiricuta",
+        "Laurentiu George Apahidean",
+        "Levente \"Levo\" Jozsef Heghedus",
+        "Loredana Maria Iuhas",
+        "Petrea Cristian Florin"
+      ]
+    },
+    {
+      "title": "STR_BI_QA_TESTER",
+      "names": [
+        "Adrian Marian Despa",
+        "Adrian Raul Vlad",
+        "Alexandru Chivu",
+        "Alexandru Grigorescu",
+        "Andrea Krisztina Kozak",
+        "Andrei Catalin Simion",
+        "Aura Bejenaru",
+        "Andrei Popa",
+        "Bogdan Vasile Logigan",
+        "Calin Cristea",
+        "Catalin Adrian Singeorzan",
+        "Catalin Cosmin Hora",
+        "Chiricuta Catalin Mirel",
+        "Cristian Isvoranu",
+        "Dragos Nicolae Armeanu",
+        "Elena Simona Ancuta",
+        "Georgiana Alina Danciu",
+        "Madalin Cristian Raileanu",
+        "Marian Ciu",
+        "Marian Rodu",
+        "Mario Bogdan",
+        "Mihai Bob",
+        "Mircea Adrian Ciolac",
+        "Miruna Cristiana Paun",
+        "Paul Andrei Vidican",
+        "Petrea Cristian Florin",
+        "Stefan Nicolae Todea",
+        "Teodor Traista",
+        "Valerian Vasile Chetan",
+        "Vladut Alexandru Golumbeanu",
+        "Andrei Teleuca",
+        "Anamaria Aura Bejenaru",
+        "Ciprian Sandu-Popa",
+        "Dordea Adrian",
+        "Florin Mihai Patru",
+        "Ninel Dohan",
+        "Pop Robert Gabriel",
+        "Rafa Muresan Rares",
+        "Torpenyi Andrei Eugen",
+        "Tudor Straton"
+      ]
+    },
+    {
+      "title": "Palatino®: Palatino is a trademark of Monotype Imaging Inc. registered in the U.S. Patent and Trademark Office and may be registered in certain other jurisdictions. "
+    },
+    {
+      "title": "STR_CANONICAL"
+    },
+    {
+      "title": "STR_JP_FONT"
+    },
+    {
+      "title": "STR_TH_FONT"
+    },
+    {
+      "title": "STR_ENGINE"
+    },
+    {
+      "title": "Kia Ora! Thanks for playing!"
+    },
+    {
+      "title": "© Gameloft 2014"
+    }
+  ]
+}

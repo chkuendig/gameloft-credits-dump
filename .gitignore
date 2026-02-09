@@ -1,0 +1,31 @@
+# Original game binaries (available on archive.org)
+*.xap
+*.XAP
+*.ipa
+*.Appx
+*.appx
+*.zip
+
+# Extracted game assets (reproducible from archive.org binaries)
+extracted/
+extracted_*/
+
+# ARK archive (too large to commit, extract from XAP)
+IceAgeAdventures/data/
+
+# Ghidra working files
+pyghidra_mcp_projects/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Duplicate/temp files
+*.xap copy
