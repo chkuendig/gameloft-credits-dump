@@ -108,9 +108,10 @@ void extract_file(ark_header *hdr, int file_idx) {
 
 Binary `.loc` files store localization strings:
 
-- **Keys**: Null-terminated ASCII strings (e.g., `STR_TITLE`, `STR_CREDITS`)
-- **Values**: UTF-16LE encoded strings
-- **Structure**: `key + null padding + length(4 bytes LE) + value(UTF-16LE)`
+- **Header**: Record count (uint32 LE)
+- **Keys**: Length-prefixed ASCII strings (uint32 LE byte count), e.g. `STR_TITLE`
+- **Values**: Length-prefixed UTF-16LE strings (uint32 LE count of UTF-16 code units)
+- **Record**: `key length + key + value length + value` (nothing is null-terminated)
 
 ## Credits Structure
 

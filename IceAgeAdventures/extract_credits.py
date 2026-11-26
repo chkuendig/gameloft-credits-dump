@@ -111,43 +111,29 @@ def extract_file_from_ark(ark_path: Path, filename: str) -> bytes:
 
 
 def parse_loc_file(data: bytes) -> dict:
-    """Parse a .loc localization file into a dictionary."""
+    """Parse a .loc localization file into a dictionary.
+
+    Layout: uint32 record count, then per record a length-prefixed ASCII key
+    (uint32 byte count) and a length-prefixed UTF-16LE value (uint32 count of
+    UTF-16 code units). Nothing is null-terminated.
+    """
     strings = {}
-    i = 0
+    count, = struct.unpack_from('<I', data, 0)
+    pos = 4
 
-    while i < len(data) - 10:
-        is_key = False
-        if data[i:i+4] in (b'STR_', b'DEV_', b'DEB_'):
-            is_key = True
-        elif data[i:i+6] == b'DEBUG_':
-            is_key = True
+    for _ in range(count):
+        key_len, = struct.unpack_from('<I', data, pos)
+        pos += 4
+        key = data[pos:pos + key_len].decode('ascii')
+        pos += key_len
 
-        if is_key:
-            key_start = i
-            while i < len(data) and 32 <= data[i] <= 126:
-                i += 1
-            key = data[key_start:i].decode('ascii')
+        value_len, = struct.unpack_from('<I', data, pos)
+        pos += 4
+        strings[key] = data[pos:pos + value_len * 2].decode('utf-16-le')
+        pos += value_len * 2
 
-            while i < len(data) and data[i] == 0:
-                i += 1
-
-            if i + 4 > len(data):
-                break
-
-            length = struct.unpack_from('<I', data, i)[0]
-            i += 4
-
-            if 0 < length < 5000:
-                byte_len = length * 2
-                if i + byte_len <= len(data):
-                    try:
-                        value = data[i:i+byte_len].decode('utf-16-le')
-                        strings[key] = value
-                        i += byte_len
-                        continue
-                    except:
-                        pass
-        i += 1
+    if pos != len(data):
+        raise ValueError(f'.loc parse ended at {pos}, expected {len(data)}')
 
     return strings
 
@@ -160,11 +146,13 @@ def resolve_credits(credits_data: dict, strings: dict) -> dict:
         title_key = entry.get('title', '')
         title = strings.get(title_key, title_key)
 
-        resolved_entry = {'title': title}
+        resolved_entry = {'key': title_key, 'title': title}
 
         if 'names' in entry:
             resolved_entry['names'] = []
             for name_key in entry['names']:
+                if name_key not in strings:
+                    print(f'   WARNING: unresolved string {name_key}')
                 name = strings.get(name_key, name_key)
                 resolved_entry['names'].append(name)
 
@@ -188,7 +176,6 @@ def format_mobygames(credits_data: dict) -> str:
         'CLJ QA Team': 'Gameloft Cluj (Romania)',
         'SOF QA Team': 'Gameloft Sofia (Bulgaria)',
         'QA Tracking Team': 'Gameloft Cluj QA Tracking',
-        'VIETNAMESE TEAM': 'Gameloft Vietnam',
         'JO2 Tracking Team': 'Gameloft Indonesia',
     }
 
@@ -212,6 +199,17 @@ def format_mobygames(credits_data: dict) -> str:
     for entry in credits_data.get('credits', []):
         title = entry.get('title', '').strip()
 
+        # The game emits both Vietnam headers back to back, then the Hanoi names,
+        # then the Saigon names, so group these by key prefix instead.
+        if title in ('VIETNAMESE TEAM', 'Hanoi Studio'):
+            continue
+        key = entry.get('key', '')
+        vietnam_group = ('Gameloft Vietnam (Hanoi Studio)' if key.startswith('STR_HAN_')
+                         else 'Gameloft Vietnam' if key.startswith('STR_SAI_') else None)
+        if vietnam_group and vietnam_group != current_group:
+            current_group = vietnam_group
+            lines += ['', current_group, '']
+
         # Skip certain entries
         if title in skip_titles or title.startswith('STR_') or title.startswith('Palatino'):
             continue
@@ -230,7 +228,7 @@ def format_mobygames(credits_data: dict) -> str:
 
         names = entry.get('names', [])
         # Filter out unresolved STR_ keys
-        names = [n.strip() for n in names if not n.startswith('STR_') and n.strip()]
+        names = [' '.join(n.split()) for n in names if not n.startswith('STR_') and n.strip()]
 
         if not names:
             continue
@@ -242,7 +240,7 @@ def format_mobygames(credits_data: dict) -> str:
 
         # Handle special cases for voice actors
         if role == 'Actors':
-            lines.append('Voice Actor')
+            lines.append('Actors')
             for name in names:
                 # Parse "Character -- Actor" format
                 if ' -- ' in name:
@@ -250,12 +248,6 @@ def format_mobygames(credits_data: dict) -> str:
                     lines.append(f'{actor} ({char})')
                 else:
                     lines.append(name)
-            lines.append('')
-            continue
-
-        if role == 'Herd Kids':
-            for name in names:
-                lines.append(f'{name} (Herd Kids)')
             lines.append('')
             continue
 
@@ -314,6 +306,9 @@ def main():
     # Resolve credits
     print("\n[4/4] Generating MobyGames format...")
     credits_resolved = resolve_credits(credits_structure, strings)
+
+    with open(RAW_DIR / 'credits_resolved.json', 'w', encoding='utf-8') as f:
+        json.dump(credits_resolved, f, indent=2, ensure_ascii=False)
 
     # Format for MobyGames
     mobygames_text = format_mobygames(credits_resolved)

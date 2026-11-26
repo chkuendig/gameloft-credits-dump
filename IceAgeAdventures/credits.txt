@@ -25,6 +25,9 @@ Trevor Gamon
 Principal Producer -- Creation
 Gustav Seymore
 
+Principal Producer -- Game Evolution
+Tony Takoushi
+
 Principal Designer
 Fawzi Mesmar
 
@@ -178,6 +181,15 @@ Reef Bates
 Sandhiya Muthukrishnan
 Scott Emery
 
+World Game Economy Design Manager
+Diego Barragan
+
+World Game Economy Design Coordinator
+Victor Ortiz
+
+Lead Customer Experience Designer
+Lucy Hoult
+
 Customer Experience Designer
 Oliver Dallas
 
@@ -193,6 +205,9 @@ Deepak Garg
 
 Global Group Marketing Manager
 Natalia Cyluk
+
+Global Product Marketing Manager
+Gary Germain
 
 Game Community Manager
 Laetitia Bricout
@@ -266,14 +281,15 @@ Ben Brown
 Voice-Over Director
 Nick Thomas
 
-Voice Actor
+Actors
 John Leguizamo (Sid)
 Denis Leary (Diego)
 Ray Romano (Manfred)
 
-Diamond White (Herd Kids)
-Tyler Merna (Herd Kids)
-Riley Stewart (Herd Kids)
+Herd Kids
+Diamond White
+Tyler Merna
+Riley Stewart
 
 Cover Art Director
 Gael Leprevost
@@ -299,7 +315,7 @@ Laurence Berard-Mondou
 Sebastien Clermont
 Emma Brossard
 
-Gameloft Vietnam
+Gameloft Vietnam (Hanoi Studio)
 
 Studio Manager
 Eric Lux
@@ -333,7 +349,7 @@ Nguyen Ba Dao
 To Van Trung
 
 Designer
-Nguyen Quoc  Hoan
+Nguyen Quoc Hoan
 Nguyen Trung Hieu
 
 3D Artist
@@ -372,6 +388,8 @@ Vu Manh Quan
 Nguyen Duy Duc
 Dao Huy Tien
 Nguyen Thu Hien
+
+Gameloft Vietnam
 
 PRODUCER
 Phan Hai Trieu
@@ -677,6 +695,15 @@ Veselin Stamenov
 
 Gameloft Cluj QA Tracking
 
+Business Intelligence QA Manager
+Victor Catalin Raicu
+
+Business Intelligence QA Studio Leads
+Carolina Angelica Cretu
+Dumitru Daniel Paraschiv
+Gabriela Sorina Sandu
+Stefan Vinasi
+
 Business Intelligence QA Leads
 Antonio Norbert Szlobodnic
 Emanuela Lavinia Sandu
@@ -685,3 +712,54 @@ Alexandru "Cradle" Dongo
 Andrei Ionut Terec
 Kinga Eva Pop
 Mihai Smeu-Mare
+
+Business Intelligence QA Senior Testers
+Bogdan Vasile Logigan
+Alexandru Bogdan Stan
+Catalin-Mirel Chiricuta
+Laurentiu George Apahidean
+Levente "Levo" Jozsef Heghedus
+Loredana Maria Iuhas
+Petrea Cristian Florin
+
+Business Intelligence QA Testers
+Adrian Marian Despa
+Adrian Raul Vlad
+Alexandru Chivu
+Alexandru Grigorescu
+Andrea Krisztina Kozak
+Andrei Catalin Simion
+Aura Bejenaru
+Andrei Popa
+Bogdan Vasile Logigan
+Calin Cristea
+Catalin Adrian Singeorzan
+Catalin Cosmin Hora
+Chiricuta Catalin Mirel
+Cristian Isvoranu
+Dragos Nicolae Armeanu
+Elena Simona Ancuta
+Georgiana Alina Danciu
+Madalin Cristian Raileanu
+Marian Ciu
+Marian Rodu
+Mario Bogdan
+Mihai Bob
+Mircea Adrian Ciolac
+Miruna Cristiana Paun
+Paul Andrei Vidican
+Petrea Cristian Florin
+Stefan Nicolae Todea
+Teodor Traista
+Valerian Vasile Chetan
+Vladut Alexandru Golumbeanu
+Andrei Teleuca
+Anamaria Aura Bejenaru
+Ciprian Sandu-Popa
+Dordea Adrian
+Florin Mihai Patru
+Ninel Dohan
+Pop Robert Gabriel
+Rafa Muresan Rares
+Torpenyi Andrei Eugen
+Tudor Straton

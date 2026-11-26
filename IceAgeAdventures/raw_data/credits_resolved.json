@@ -1,18 +1,23 @@
 {
   "credits": [
     {
+      "key": "STR_TITLE",
       "title": "Ice Age Adventures"
     },
     {
+      "key": "STR_INFO",
       "title": "INFO: www.gameloft.com"
     },
     {
+      "key": "STR_CREDITS",
       "title": "CREDITS"
     },
     {
-      "title": "STR_FOX"
+      "key": "STR_FOX",
+      "title": "Ice Age Adventures TM & © 2014 Twentieth Century Fox Film Corporation. All rights reserved. Ice Age Adventures game software, excluding Twentieth Century Fox elements © 2014 Gameloft. All Rights Reserved. Gameloft and the Gameloft logo are trademarks of Gameloft in the U.S. and/or other countries."
     },
     {
+      "key": "STR_EXECUTIVE_PRODUCER",
       "title": "Executive Producers",
       "names": [
         "Julie Beaugrand",
@@ -20,21 +25,25 @@
       ]
     },
     {
+      "key": "STR_AUCKLAND_STUDIO",
       "title": "Auckland Studio"
     },
     {
+      "key": "STR_STUDIO_MANAGER",
       "title": "Managing Director",
       "names": [
         "Patrick Wagner"
       ]
     },
     {
+      "key": "STR_TECHNICAL_DIRECTOR",
       "title": "Technical Director",
       "names": [
         "Daniel Stephens"
       ]
     },
     {
+      "key": "STR_ART_DIRECTOR",
       "title": "Art Directors",
       "names": [
         "Jonathan Dower",
@@ -42,96 +51,112 @@
       ]
     },
     {
+      "key": "STR_DESIGN_DIRECTOR",
       "title": "Design Director",
       "names": [
         "Greg Herboek "
       ]
     },
     {
+      "key": "STR_PRODUCTION_DIRECTOR",
       "title": "Production Director",
       "names": [
         "Trevor Gamon"
       ]
     },
     {
+      "key": "STR_PRINCIPAL_PRODUCER",
       "title": "Principal Producer -- Creation",
       "names": [
         "Gustav Seymore"
       ]
     },
     {
-      "title": "STR_PRINCIPAL_PRODUCER_PHASE_2",
+      "key": "STR_PRINCIPAL_PRODUCER_PHASE_2",
+      "title": "Principal Producer -- Game Evolution",
       "names": [
         "Tony Takoushi"
       ]
     },
     {
+      "key": "STR_PRINCIPAL_DESIGNER",
       "title": "Principal Designer",
       "names": [
         "Fawzi Mesmar"
       ]
     },
     {
+      "key": "STR_PRINCIPAL_ENVIRONMENT_ARTIST",
       "title": "Principal Environment Artist",
       "names": [
         "Pat Dunal"
       ]
     },
     {
+      "key": "STR_2D_PRINCIPAL_ARTIST",
       "title": "Principal 2D Artist",
       "names": [
         "Matt Gretton"
       ]
     },
     {
+      "key": "STR_PRINCIPAL_ANIMATOR",
       "title": "Principal Animator",
       "names": [
         "Jason Tassell"
       ]
     },
     {
+      "key": "STR_PRINCIPAL_CHARACTER_ARTIST",
       "title": "Principal Character Artist",
       "names": [
         "Soo-Ling Lyle Tassell"
       ]
     },
     {
+      "key": "STR_PRODUCER",
       "title": "Producer",
       "names": [
         "Ellen Jurik"
       ]
     },
     {
+      "key": "STR_ANDROID_PRODUCER",
       "title": "Android/W8 Producer",
       "names": [
         "Marie-Laure Maurannes"
       ]
     },
     {
+      "key": "STR_SENIOR_DESIGNER",
       "title": "Lead Game Designer",
       "names": [
         "Jerome Kelsey"
       ]
     },
     {
+      "key": "STR_DESIGNER",
       "title": "Designer",
       "names": [
         "Cliff Kamarga"
       ]
     },
     {
+      "key": "STR_GED",
       "title": "Game Economy Designer",
       "names": [
         "Julien Le Cadre"
       ]
     },
     {
+      "key": "STR_WRITER",
       "title": "Writer",
       "names": [
         "Sam Gill"
       ]
     },
     {
+      "key": "STR_LEAD_PROGRAMMER",
       "title": "Lead Programmers",
       "names": [
         "Didier Pujol",
@@ -140,6 +165,7 @@
       ]
     },
     {
+      "key": "STR_PROGRAMMERS",
       "title": "Programmers",
       "names": [
         "Evgeny Yashin",
@@ -157,12 +183,14 @@
       ]
     },
     {
+      "key": "STR_LEAD_ENGINE_PROGRAMMER",
       "title": "Lead Engine Programmer",
       "names": [
         "Ryan Anderson"
       ]
     },
     {
+      "key": "STR_ENGINE_PROGRAMMERS",
       "title": "Engine Programmers",
       "names": [
         "Eugene Goh",
@@ -176,12 +204,14 @@
       ]
     },
     {
+      "key": "STR_ONLINE_INTERLOCUTOR",
       "title": "Lead Online Programmer",
       "names": [
         "Jonathan Lawrence"
       ]
     },
     {
+      "key": "STR_ONLINE_PROGRAMMERS",
       "title": "Online Programmers",
       "names": [
         "Michael Bell",
@@ -192,6 +222,7 @@
       ]
     },
     {
+      "key": "STR_PROGRAMMING_SPECIAL_THANKS",
       "title": "Programming Special Thanks",
       "names": [
         "Aaron Stafford",
@@ -202,36 +233,42 @@
       ]
     },
     {
+      "key": "STR_LEAD_ARTIST",
       "title": "Lead Artists",
       "names": [
         "Steven Tramacchi"
       ]
     },
     {
+      "key": "STR_LEAD_TECHNICAL_ARTIST",
       "title": "Lead Technical Artist",
       "names": [
         "Caroline Jeffries"
       ]
     },
     {
+      "key": "STR_TECHNICAL_ARTIST",
       "title": "Technical Artist",
       "names": [
         "Alexey Botkov"
       ]
     },
     {
+      "key": "STR_JUNIOR_TECHNICAL_ARTIST",
       "title": "Junior Technical Artist",
       "names": [
         "Daniel Hoogland"
       ]
     },
     {
+      "key": "STR_SENIOR_ENVIRONMENT_ARTIST",
       "title": "Senior Environment Artist",
       "names": [
         "Garreth King"
       ]
     },
     {
+      "key": "STR_ENVIRONMENT_ARTIST",
       "title": "Environment Artists",
       "names": [
         "Xiao Tian",
@@ -241,12 +278,14 @@
       ]
     },
     {
+      "key": "STR_LEAD_CHARACTER_ARTIST",
       "title": "Lead Character Artists",
       "names": [
         "Xinbo Yang"
       ]
     },
     {
+      "key": "STR_CHARACTER_ARTISTS",
       "title": "Character Artists",
       "names": [
         "Kazuko Nishitani",
@@ -256,6 +295,7 @@
       ]
     },
     {
+      "key": "STR_ANIMATORS",
       "title": "Animators",
       "names": [
         "Nick Smith",
@@ -266,18 +306,21 @@
       ]
     },
     {
+      "key": "STR_CONCEPT_ARTIST",
       "title": "Concept Artist",
       "names": [
         "Sam Yang"
       ]
     },
     {
+      "key": "STR_LEAD_UI_ARTIST",
       "title": "Lead UI Artist",
       "names": [
         "Gregor Czaykowski"
       ]
     },
     {
+      "key": "STR_UI_ARTISTS",
       "title": "UI Artists",
       "names": [
         "Jano Vesina",
@@ -285,6 +328,7 @@
       ]
     },
     {
+      "key": "STR_ ADDITIONAL_ART",
       "title": "Additional Art",
       "names": [
         "Dean Stolpman",
@@ -296,15 +340,18 @@
       ]
     },
     {
+      "key": "STR_LOCAL_QA",
       "title": "Local QA"
     },
     {
+      "key": "STR_LEAD_LOCAL_QA",
       "title": "Quality Assurance Lead",
       "names": [
         "Nickolas Gardner "
       ]
     },
     {
+      "key": "STR_LOCAL_QA_TESTERS",
       "title": "Quality Assurance",
       "names": [
         "Fiona Barnes",
@@ -319,30 +366,35 @@
       ]
     },
     {
-      "title": "STR_WORLD_GED_MANAGER",
+      "key": "STR_WORLD_GED_MANAGER",
+      "title": "World Game Economy Design Manager",
       "names": [
         "Diego Barragan"
       ]
     },
     {
-      "title": "STR_WORLD_GED_COORDINATOR",
+      "key": "STR_WORLD_GED_COORDINATOR",
+      "title": "World Game Economy Design Coordinator",
       "names": [
         "Victor Ortiz"
       ]
     },
     {
-      "title": "STR_CUSTOMER_XP_DESIGNER_LEAD",
+      "key": "STR_CUSTOMER_XP_DESIGNER_LEAD",
+      "title": "Lead Customer Experience Designer ",
       "names": [
         "Lucy Hoult"
       ]
     },
     {
+      "key": "STR_CUSTOMER_XP_DESIGNER",
       "title": "Customer Experience Designer",
       "names": [
         "Oliver Dallas"
       ]
     },
     {
+      "key": "STR_BUSINESS_PERFORMANCE_MANAGERS",
       "title": "Business Performance Managers",
       "names": [
         "Joey Chen",
@@ -350,36 +402,42 @@
       ]
     },
     {
+      "key": "STR_BUSINESS_PERFORMANCE_DIRECTOR",
       "title": "Business Performance Director",
       "names": [
         "Cecile Hemery"
       ]
     },
     {
+      "key": "STR_DATA_SCIENTIST",
       "title": "Data Scientist",
       "names": [
         "Deepak Garg"
       ]
     },
     {
+      "key": "STR_GLOBAL_GROUP_MKT_MANAGER",
       "title": "Global Group Marketing Manager",
       "names": [
         "Natalia Cyluk"
       ]
     },
     {
-      "title": "STR_GLOBAL_PRODUCT_MKT_MANAGER",
+      "key": "STR_GLOBAL_PRODUCT_MKT_MANAGER",
+      "title": "Global Product Marketing Manager",
       "names": [
         "Gary Germain"
       ]
     },
     {
+      "key": "STR_COMMUNITY_MANAGER",
       "title": "Game Community Manager",
       "names": [
         "Laetitia Bricout"
       ]
     },
     {
+      "key": "STR_HUMAN_RESOURCES",
       "title": "Human Resources",
       "names": [
         "Cris Zamudio",
@@ -392,6 +450,7 @@
       ]
     },
     {
+      "key": "STR_IT_SUPPORT",
       "title": "IT Support",
       "names": [
         "Nick Duff",
@@ -400,6 +459,7 @@
       ]
     },
     {
+      "key": "STR_LOC_TRACK_ANALYSTS",
       "title": "Localization/Tracking Analysts",
       "names": [
         "Phoebe Zhong",
@@ -409,12 +469,14 @@
       ]
     },
     {
+      "key": "STR_LOC_MANAGER",
       "title": "Localization Manager",
       "names": [
         "Alexis Green-Painchaud"
       ]
     },
     {
+      "key": "STR_LOC_COORDINATORS",
       "title": "Localization Coordinators",
       "names": [
         "Alicja Buffa",
@@ -424,6 +486,7 @@
       ]
     },
     {
+      "key": "STR_LOCALIZATION",
       "title": "Localization",
       "names": [
         "Owen Weiss",
@@ -434,6 +497,7 @@
       ]
     },
     {
+      "key": "STR_LOC_BUG_SPECIALISTS",
       "title": "Localization Bug Specialists",
       "names": [
         "Frederic Moreau",
@@ -442,24 +506,28 @@
       ]
     },
     {
+      "key": "STR_AUDIO_DIRECTOR",
       "title": "Audio Director",
       "names": [
         "Arnaud Galand"
       ]
     },
     {
+      "key": "STR_MUSIC",
       "title": "Music",
       "names": [
         "Alexandre Jacob"
       ]
     },
     {
+      "key": "STR_SOUND_DESIGN",
       "title": "Sound Design",
       "names": [
         "Bart Klepka"
       ]
     },
     {
+      "key": "STR_ADDITIONAL_SOUND_DESIGN",
       "title": "Additional Sound Design",
       "names": [
         "David Jalbert",
@@ -467,36 +535,42 @@
       ]
     },
     {
+      "key": "STR_VO_MANAGER",
       "title": "Voice-Over Manager",
       "names": [
         "Jason Cushing"
       ]
     },
     {
+      "key": "STR_VOICE_PRODUCTIOIN",
       "title": "Casting and Production",
       "names": [
         "SomaTone Interactive Inc."
       ]
     },
     {
+      "key": "STR_VOICE_PRODUCER",
       "title": "Voice-Over Producer ",
       "names": [
         "Ben Brown"
       ]
     },
     {
+      "key": "STR_TALENT_COORDINATOR",
       "title": "Talent Coordinator",
       "names": [
         "Ben Brown"
       ]
     },
     {
+      "key": "STR_VO_DIRECTOR",
       "title": "Voice-Over Director",
       "names": [
         "Nick Thomas "
       ]
     },
     {
+      "key": "STR_VO_ACTORS",
       "title": "Actors",
       "names": [
         "Sid -- John Leguizamo",
@@ -505,6 +579,7 @@
       ]
     },
     {
+      "key": "STR_VO_HERD_KIDS",
       "title": "Herd Kids",
       "names": [
         "Diamond White",
@@ -513,18 +588,21 @@
       ]
     },
     {
+      "key": "STR_COVER_ART_DIRECTOR",
       "title": "Cover Art Director",
       "names": [
         "Gael Leprevost"
       ]
     },
     {
+      "key": "STR_COVER_ART_PRODUCER",
       "title": "Art Icon Producer",
       "names": [
         "Eva Prada"
       ]
     },
     {
+      "key": "STR_COVER_ARTIST",
       "title": "Cover Artists",
       "names": [
         "David Laguens",
@@ -532,18 +610,21 @@
       ]
     },
     {
+      "key": "STR_WORLD_AUDIO_TECH_MANAGER",
       "title": "World Audio Technical Manager",
       "names": [
         "Ulrich Frantz"
       ]
     },
     {
+      "key": "STR_LEAD_SOUND_QA",
       "title": "Lead Sound QA",
       "names": [
         "Gabriel Boivin-Simard"
       ]
     },
     {
+      "key": "STR_SOUND_QA",
       "title": "Sound QA",
       "names": [
         "Veronique Tremblay",
@@ -555,18 +636,22 @@
       ]
     },
     {
+      "key": "STR_SAI_STUDIO",
       "title": "VIETNAMESE TEAM"
     },
     {
+      "key": "STR_HAN_STUDIO",
       "title": "Hanoi Studio"
     },
     {
+      "key": "STR_HAN_STUDIO_MANAGER",
       "title": "Studio Manager",
       "names": [
         "Eric Lux"
       ]
     },
     {
+      "key": "STR_HAN_LEAD_PRODUCER",
       "title": "Lead Producer",
       "names": [
         "Arthur Michoux",
@@ -574,6 +659,7 @@
       ]
     },
     {
+      "key": "STR_HAN_PRODUCER",
       "title": "Producer",
       "names": [
         "Christian Kündig",
@@ -581,12 +667,14 @@
       ]
     },
     {
+      "key": "STR_HAN_ANDROID_LEAD",
       "title": "Studio Lead Programmer",
       "names": [
         "Dinh Van Tien"
       ]
     },
     {
+      "key": "STR_HAN_LEAD_PROGRAMMER",
       "title": "Lead Programmer",
       "names": [
         "Nguyen Huy Dung",
@@ -594,6 +682,7 @@
       ]
     },
     {
+      "key": "STR_HAN_DEV",
       "title": "Programmers",
       "names": [
         "Nguyen Huu Bang",
@@ -610,6 +699,7 @@
       ]
     },
     {
+      "key": "STR_HAN_DESIGNER",
       "title": "Designer",
       "names": [
         "Nguyen Quoc  Hoan",
@@ -617,30 +707,35 @@
       ]
     },
     {
+      "key": "STR_HAN_ARTIST",
       "title": "3D Artist",
       "names": [
         "Hoang Thi Lien"
       ]
     },
     {
+      "key": "STR_HAN_QA",
       "title": "QA Manager",
       "names": [
         "Nguyen Truong Dinh"
       ]
     },
     {
+      "key": "STR_HAN_QAPM",
       "title": "QA Project Manager",
       "names": [
         "Dang Quang Dung"
       ]
     },
     {
+      "key": "STR_HAN_QALEAD",
       "title": "Quality Assurance Lead",
       "names": [
         "Thai Anh Tu"
       ]
     },
     {
+      "key": "STR_HAN_TESTER",
       "title": "QA Testers",
       "names": [
         "Nguyen Bao Khanh",
@@ -657,12 +752,14 @@
       ]
     },
     {
+      "key": "STR_HAN_SOUND_LEAD",
       "title": "Lead Sound QA",
       "names": [
         "Nguyen Thanh Dat"
       ]
     },
     {
+      "key": "STR_HAN_QASOUND",
       "title": "Sound QA",
       "names": [
         "Nguyen Thi Chi",
@@ -675,18 +772,21 @@
       ]
     },
     {
+      "key": "STR_SAI_PRODUCER",
       "title": "PRODUCER",
       "names": [
         "Phan Hai Trieu"
       ]
     },
     {
+      "key": "STR_SAI_LEAD_PROGRAMMER",
       "title": "LEAD PROGRAMMER",
       "names": [
         "Vo Van Khoa"
       ]
     },
     {
+      "key": "STR_SAI_DEV",
       "title": "PROGRAMMER",
       "names": [
         "Truong Quoc Chien",
@@ -699,6 +799,7 @@
       ]
     },
     {
+      "key": "STR_SAI_DESIGNER",
       "title": "GRAPHIC DESIGNER",
       "names": [
         "Le Hung Ba",
@@ -706,6 +807,7 @@
       ]
     },
     {
+      "key": "STR_SAI_ARTIST",
       "title": "3D ARTIST",
       "names": [
         "Le Vo Dung",
@@ -713,24 +815,28 @@
       ]
     },
     {
+      "key": "STR_SAI_QA",
       "title": "QA STUDIO MANAGER",
       "names": [
         "Nguyen Le Minh Trieu"
       ]
     },
     {
+      "key": "STR_SAI_QAPM",
       "title": "QA PROJECT MANAGER",
       "names": [
         "Ta Phu Cuong"
       ]
     },
     {
+      "key": "STR_SAI_QALEAD",
       "title": "QA LEAD",
       "names": [
         "Nguyen Tran Thuyen"
       ]
     },
     {
+      "key": "STR_SAI_TESTER",
       "title": "QA",
       "names": [
         "Pham Ngoc Khanh",
@@ -747,12 +853,14 @@
       ]
     },
     {
+      "key": "STR_SAI_LEAD_SOUND_QA",
       "title": "LEAD SOUND QA",
       "names": [
         "Huynh Tuan Kiet"
       ]
     },
     {
+      "key": "STR_SAI_SOUND_QA",
       "title": "SOUND QA",
       "names": [
         "Ta Tuan Anh",
@@ -760,33 +868,39 @@
       ]
     },
     {
+      "key": "STR_JP_TEAM",
       "title": "Japan Team"
     },
     {
+      "key": "STR_JP_STUDIO_MANAGER",
       "title": "Studio Manager",
       "names": [
         "Camille Houssais"
       ]
     },
     {
+      "key": "STR_JP_PRODUCTION_MANAGER",
       "title": "Production Manager",
       "names": [
         "Thibault Beuve"
       ]
     },
     {
+      "key": "STR_JP_PRODUCER",
       "title": "Producer",
       "names": [
         "Christophe Couderq"
       ]
     },
     {
+      "key": "STR_JP_LOC_LEAD",
       "title": "Localization Lead",
       "names": [
         "Chihomi Sasaki"
       ]
     },
     {
+      "key": "STR_JP_LOC",
       "title": "Localization",
       "names": [
         "Keigo Yoshida",
@@ -798,12 +912,14 @@
       ]
     },
     {
+      "key": "STR_JP_QA_MANAGER",
       "title": "QA Manager",
       "names": [
         "Akane Kirimoto"
       ]
     },
     {
+      "key": "STR_JP_QA_LEADS",
       "title": "Quality Assurance Leads",
       "names": [
         "Aya Sakaue",
@@ -811,6 +927,7 @@
       ]
     },
     {
+      "key": "STR_JP_QA",
       "title": "Quality Assurance",
       "names": [
         "Minami Uekusa",
@@ -827,15 +944,18 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA_TEAM",
       "title": "CLJ QA Team"
     },
     {
+      "key": "STR_WORLD_QA_MANAGER",
       "title": "World QA Manager",
       "names": [
         "Nicusor Cojocaru"
       ]
     },
     {
+      "key": "STR_CLJ_QA_MANAGERS",
       "title": "QA Managers",
       "names": [
         "Simion Dordea",
@@ -843,6 +963,7 @@
       ]
     },
     {
+      "key": "STR_CLJ_SENIOR_QA_PROJECT_MANAGER1",
       "title": "QA Senior Project Managers",
       "names": [
         "Daniel Oprean",
@@ -850,12 +971,14 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA_PROJECT_MANAGER",
       "title": "QA Project Manager",
       "names": [
         "Ruxandra Nicolescu"
       ]
     },
     {
+      "key": "STR_CLJ_QA_LEADS",
       "title": "Quality Assurance Leads",
       "names": [
         "Diana Laura Copindean",
@@ -864,6 +987,7 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA_SENIORS",
       "title": "Quality Assurance Seniors",
       "names": [
         "Nicoleta Timis",
@@ -875,6 +999,7 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA",
       "title": "Quality Assurance",
       "names": [
         "Alexandru Bogdan Rosu",
@@ -895,6 +1020,7 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA_PROJECT_MANAGER2",
       "title": "QA Project Managers",
       "names": [
         "Claudiu Adrian Tecsa",
@@ -902,6 +1028,7 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA_LEADS1",
       "title": "Quality Assurance Leads",
       "names": [
         "Mihai Florin Mesesan",
@@ -910,6 +1037,7 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA_SENIORS_02",
       "title": "Quality Assurance Seniors",
       "names": [
         "Sergiu Dan Radu",
@@ -922,6 +1050,7 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA1",
       "title": "Quality Assurance",
       "names": [
         "Ovidiu Valentin Cuesdeanu",
@@ -954,12 +1083,14 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA_PROJECT_MANAGER3",
       "title": "QA Project Manager",
       "names": [
         "Alexandru Moldovan"
       ]
     },
     {
+      "key": "STR_CLJ_QA_SENIORS_03",
       "title": "Quality Assurance Seniors",
       "names": [
         "Toth Denis Adrian",
@@ -967,6 +1098,7 @@
       ]
     },
     {
+      "key": "STR_CLJ_QA2",
       "title": "Quality Assurance",
       "names": [
         "Andreca Calin Vasile",
@@ -988,33 +1120,39 @@
       ]
     },
     {
+      "key": "STR_KR_TEAM",
       "title": "Korea Team"
     },
     {
+      "key": "STR_KR_STUDIO_MANAGER",
       "title": "Studio Manager",
       "names": [
         "Taeil Kim"
       ]
     },
     {
+      "key": "STR_KR_PRODUCER",
       "title": "Producer",
       "names": [
         "Kihoon Kim"
       ]
     },
     {
+      "key": "STR_KR_QA_MANAGER",
       "title": "QA Manager",
       "names": [
         "Seongjoon Lee"
       ]
     },
     {
+      "key": "STR_KR_LOC_LEAD",
       "title": "Localization Lead",
       "names": [
         "Semin Jeon"
       ]
     },
     {
+      "key": "STR_KR_LOC",
       "title": "Localization",
       "names": [
         "Yuna Park",
@@ -1023,6 +1161,7 @@
       ]
     },
     {
+      "key": "STR_KR_QA_LEAD",
       "title": "QA Leads",
       "names": [
         "Hyesung Ryu",
@@ -1030,6 +1169,7 @@
       ]
     },
     {
+      "key": "STR_KR_QA_TESTER",
       "title": "QA Testers",
       "names": [
         "Minji Kim",
@@ -1042,6 +1182,7 @@
       ]
     },
     {
+      "key": "STR_WORLD_ART_TEAM",
       "title": "World Art Team (Barcelona)",
       "names": [
         "Gwenael Heliou",
@@ -1049,15 +1190,18 @@
       ]
     },
     {
+      "key": "STR_SOF_QA_TEAM",
       "title": "SOF QA Team"
     },
     {
+      "key": "STR_SOF_QA_MANAGER",
       "title": "QA Manager",
       "names": [
         "Martin Tsenov"
       ]
     },
     {
+      "key": "STR_SOF_QA_PROJECT_MANAGER",
       "title": "QA Project Managers",
       "names": [
         "Gergana Pachalieva",
@@ -1065,6 +1209,7 @@
       ]
     },
     {
+      "key": "STR_SOF_QA_LEADS",
       "title": "Quality Assurance Leads",
       "names": [
         "Anton Spirin",
@@ -1074,6 +1219,7 @@
       ]
     },
     {
+      "key": "STR_SOF_QA_SENIORS",
       "title": "Quality Assurance Seniors",
       "names": [
         "Hristina Nikolova",
@@ -1084,6 +1230,7 @@
       ]
     },
     {
+      "key": "STR_SOF_QA",
       "title": "Quality Assurance",
       "names": [
         "Aleksandar Tsankov",
@@ -1119,16 +1266,19 @@
       ]
     },
     {
+      "key": "STR_BI_TRACKING",
       "title": "QA Tracking Team"
     },
     {
-      "title": "STR_BI_QA_MANAGER",
+      "key": "STR_BI_QA_MANAGER",
+      "title": "Business Intelligence QA Manager",
       "names": [
         "Victor Catalin Raicu"
       ]
     },
     {
-      "title": "STR_BI_QA_STUDIO_LEAD",
+      "key": "STR_BI_QA_STUDIO_LEAD",
+      "title": "Business Intelligence QA Studio Leads",
       "names": [
         "Carolina Angelica Cretu",
         "Dumitru Daniel Paraschiv",
@@ -1137,6 +1287,7 @@
       ]
     },
     {
+      "key": "STR_BI_QA_LEAD",
       "title": "Business Intelligence QA Leads",
       "names": [
         "Antonio Norbert Szlobodnic",
@@ -1149,7 +1300,8 @@
       ]
     },
     {
-      "title": "STR_BI_QA_SENIOR_TESTER",
+      "key": "STR_BI_QA_SENIOR_TESTER",
+      "title": "Business Intelligence QA Senior Testers",
       "names": [
         "Bogdan Vasile Logigan",
         "Alexandru Bogdan Stan",
@@ -1161,7 +1313,8 @@
       ]
     },
     {
-      "title": "STR_BI_QA_TESTER",
+      "key": "STR_BI_QA_TESTER",
+      "title": "Business Intelligence QA Testers",
       "names": [
         "Adrian Marian Despa",
         "Adrian Raul Vlad",
@@ -1206,24 +1359,31 @@
       ]
     },
     {
+      "key": "STR_PALATINO",
       "title": "Palatino®: Palatino is a trademark of Monotype Imaging Inc. registered in the U.S. Patent and Trademark Office and may be registered in certain other jurisdictions. "
     },
     {
-      "title": "STR_CANONICAL"
+      "key": "STR_CANONICAL",
+      "title": "© 2010 Canonical Ltd. Ubuntu and Canonical are registered trademarks of Canonical Ltd. http://font.ubuntu.com/ufl/"
     },
     {
-      "title": "STR_JP_FONT"
+      "key": "STR_JP_FONT",
+      "title": "PopHappiness-Std_EB\nFontworks Inc. for Japanese font"
     },
     {
-      "title": "STR_TH_FONT"
+      "key": "STR_TH_FONT",
+      "title": "Quark Font by Typomancer from http://www.f0nt.com/release/quark/"
     },
     {
-      "title": "STR_ENGINE"
+      "key": "STR_ENGINE",
+      "title": "This title uses components of the RKEngine. Daniel Stephens www.rkengine.com"
     },
     {
+      "key": "STR_CREDITS_THE_END",
       "title": "Kia Ora! Thanks for playing!"
     },
     {
+      "key": "STR_CREDITS_THE_END1",
       "title": "© Gameloft 2014"
     }
   ]
